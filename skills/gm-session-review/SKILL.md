@@ -13,15 +13,13 @@ Follow the steps in order.
 
 ## Step 1: Collect the inputs
 
-You need:
+Don't ask the GM for anything up front. Work out what you need from the transcript and from what you already have access to, and go straight to the review.
 
 - **The transcript.** This is the only required input. It may be pasted in, uploaded, or a file path.
-- **Which speaker is the GM.** Transcripts usually label lines with usernames, though some are already labeled "GM" and by character. If you guess wrong, you'll coach the GM on something a player said.
-- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Watch for characters who go by more than one name at the table.
-- **Which game it is.** This picks the principles in step 2.
-- **The GM's notes, if any.** Prep notes, notes about the players, plans for what's coming, or summaries of earlier sessions such as a campaign knowledge base. They're optional and often missing.
-
-Work out what you can from the transcript and the conversation first. The GM is usually the speaker who describes scenes and asks "what do you do?" The game and character names often come up at the table. Then ask the GM one short message covering only what you couldn't tell, and ask whether they have notes. If they don't answer or say "just go", proceed with your best guesses. If a guess affects a particular finding, say so in that finding.
+- **Which speaker is the GM.** Transcripts may label lines with usernames, or already say "GM" and use character names. The GM is usually the speaker who describes scenes and asks "what do you do?" If you guess wrong, you'll coach the GM on something a player said, so this is the one thing worth asking about: ask only if you really can't tell.
+- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Character names usually come up at the table. Watch for characters who go by more than one name.
+- **Which game it is.** This picks the principles in step 2. Work it out from the request, the transcript or the notes. If you can't tell, use the universal principles.
+- **The GM's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be prep notes, notes about the players, plans for what's coming, summaries of earlier sessions, a campaign knowledge base, or the game's rules. Don't ask for notes. Many reviews will have none.
 
 **Don't read anything written about this session after it was played:** recaps, extracted events, earlier reviews of it, or notes and knowledge base pages updated from it. They carry someone else's view of what mattered, and you'll anchor on it instead of on what happened. Material about earlier sessions and the wider campaign is fine. If a file mixes the two, use a version from before this session if one exists, or skip the parts about this session.
 
@@ -59,6 +57,7 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 
 Before a moment becomes a finding, run these checks. Drop or rewrite anything that fails.
 
+- **Is it about the rules?** The review coaches the GM on running the story and the game, not on rules accuracy. Knowing the rules helps you follow the transcript, but leave out rules mistakes, misremembered mechanics, and how a rule should have been applied.
 - **Can the GM change it?** Coaching only helps if the GM could do something differently. A player talked over on a busy voice call, or a player who forgot what's on their own character sheet, isn't something the GM controls. Leave it out.
 - **Would the GM already know this?** Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. If the GM said it themselves at the table, they know. Look for what the GM isn't thinking about.
 - **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for it. Players arguing about something afterward is not proof it was never said.

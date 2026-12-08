@@ -97,7 +97,6 @@ The notes don't add top items or reorder them. Something the GM planned that nev
 - **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
 - **Quote what was said, made easy to read.** Keep the speaker's words and meaning, and don't turn a demand into an offer. You can tidy a quote: drop stutters and repeated words, and fix obvious speech-to-text errors. The GM should understand the quote on one read.
 - **Give the timestamp with each quote,** copied from the transcript, if the transcript has timestamps. A tidied quote won't match the transcript word for word, so the timestamp is how the GM finds it.
-- **Use plain words and short sentences.** The GM may read this on a phone between sessions. Say what you mean directly, and give a concrete example rather than an abstraction.
 - **Keep the evidence short.** The GM was at the table. One or two quotes are enough to find the moment.
 
 ### Layout

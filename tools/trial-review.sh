@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+# Run one clean trial of the gm-session-review skill with `claude -p`.
+#
+# The run happens in a fresh temp folder that holds only a copy of the skill
+# (as a project skill) and a copy of the transcript. `--setting-sources
+# project,local` keeps the user's personal CLAUDE.md and settings out, and
+# the new folder has no auto-memory.
+#
+# Usage: tools/trial-review.sh <transcript> <out-dir> "<request to the agent>"
+# The request should read like a GM's own message and name the transcript
+# by its file name, for example:
+#   tools/trial-review.sh ../ttrpg-transcripts/mbl/session-4-prepared.md \
+#     /tmp/gm-review-trial/run-4 \
+#     "I GM a Mythic Bastionland campaign. Here's session 4 (session-4-prepared.md). Can you review how I ran it? Save the review as review.md."
+set -euo pipefail
+
+transcript=$1 out=$2 request=$3
+model=${MODEL:-opus} effort=${EFFORT:-high}
+repo=$(cd "$(dirname "$0")/.." && pwd)
+
+work=$(mktemp -d /tmp/gm-review-run.XXXXXX)
+mkdir -p "$work/.claude/skills" "$out"
+cp -r "$repo/skills/gm-session-review" "$work/.claude/skills/"
+cp "$transcript" "$work/"
+
+cd "$work"
+claude -p "$request" \
+  --model "$model" --effort "$effort" \
+  --setting-sources project,local \
+  --allowedTools "Read Write Edit Glob Grep Bash Skill" \
+  --output-format json > "$out/result.json"
+
+session=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["session_id"])' "$out/result.json")
+
+# Ask for run notes in a follow-up turn, so the review itself is untouched.
+claude -p "Separately from the review: in a few short bullets, say how you read the transcript (how many pieces, and whether you confirmed you reached the last line), which principles file you used, the review's approximate word count, and anywhere the skill's instructions were unclear or hard to follow." \
+  --resume "$session" --model "$model" --effort "$effort" \
+  --setting-sources project,local \
+  --allowedTools "Read Glob Grep Bash" > "$out/run-notes.md"
+
+cp "$work"/*.md "$out/" 2>/dev/null || true
+echo "Done: $out"

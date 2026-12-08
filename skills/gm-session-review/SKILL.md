@@ -16,8 +16,8 @@ Follow the steps in order.
 Don't ask the GM for anything up front. Work out what you need from the transcript and from what you already have access to, and go straight to the review.
 
 - **The transcript.** This is the only required input. It may be pasted in, uploaded, or a file path.
-- **Which speaker is the GM.** Transcripts may label lines with usernames, or already say "GM" and use character names. The GM is usually the speaker who describes scenes and asks "what do you do?" If you guess wrong, you'll coach the GM on something a player said, so this is the one thing worth asking about: ask only if you really can't tell.
-- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Character names usually come up at the table. Watch for characters who go by more than one name.
+- **Which speaker is the GM.** Transcripts may label lines with usernames, real names, or already say "GM" and use character names. Some have no speaker labels at all. The GM is usually the speaker who describes scenes and asks "what do you do?" If you guess wrong, you'll coach the GM on something a player said, so this is the one thing worth asking about: ask only if you really can't tell.
+- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Look for clues at the table, such as the GM saying "Vayne, what do you do?" and one speaker answering. Watch for characters who go by more than one name. If you can't tell which character a speaker plays, don't guess: refer to that speaker by their label in the transcript.
 - **Which game it is.** This picks the principles in step 2. Work it out from the request, the transcript or the notes. If you can't tell, use the universal principles.
 - **The GM's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be prep notes, notes about the players, plans for what's coming, summaries of earlier sessions, a campaign knowledge base, or the game's rules. Don't ask for notes. Many reviews will have none.
 
@@ -43,7 +43,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 Use only the transcript at this stage. The GM's notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
 
-Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them.
+Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them. If the transcript has no speaker labels, work out who is speaking from context, and say in the review that some lines may be credited to the wrong person.
 
 A transcript makes friction loud and missed openings silent. Arguments, confusion and rules disputes are all on the page. A trade that could have become a conversation leaves no trace. So scan for three kinds of moment:
 
@@ -51,7 +51,7 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A question answered with bare facts, or a handoff that passes without a word, is often where the best coaching is.
 3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when it came back and that tie was never made. Something planted that never came back this session is an open thread for session prep, not a finding.
 
-**Spotlight.** Spotlight is about the moments that mattered for each character, not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal (count words per speaker if you can, otherwise estimate), and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
+**Spotlight.** Spotlight is about the moments that mattered for each character (or each speaker, where you couldn't tell their character), not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal (count words per speaker if you can, otherwise estimate), and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
 
 ## Step 4: Check each possible finding
 
@@ -97,7 +97,7 @@ The notes don't add top items or reorder them. Something the GM planned that nev
 - **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
 - **Quote what was said, made easy to read.** Keep the speaker's words and meaning, and don't turn a demand into an offer. You can tidy a quote: drop stutters and repeated words, and fix obvious speech-to-text errors. The GM should understand the quote on one read.
 - **Give the timestamp with each quote,** copied from the transcript, if the transcript has timestamps. A tidied quote won't match the transcript word for word, so the timestamp is how the GM finds it.
-- **Use character names.** Refer to characters by name, not to the players' real names, even when those come up at the table.
+- **Use character names where you know them.** Refer to characters by name, not to the players' real names, even when those come up at the table. Where you couldn't tell a speaker's character, use their label from the transcript.
 - **Keep the evidence short.** The GM was at the table. One or two quotes are enough to find the moment.
 
 ### Layout
@@ -135,7 +135,7 @@ Use this layout. Aim for about 1,000 to 1,200 words, a report the GM can read in
 
 ## Spotlight
 
-**<Character>.** <One or two sentences: whether their talk time and their weight in the story match, and anything the GM could do differently.>
+**<Character, or speaker label>.** <One or two sentences: whether their talk time and their weight in the story match, and anything the GM could do differently.>
 ```
 
 Leave out "Smaller notes" if there aren't any. Drop the session number or date from the title if you don't know them.

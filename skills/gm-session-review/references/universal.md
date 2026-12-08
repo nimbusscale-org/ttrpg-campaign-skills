@@ -125,7 +125,7 @@ Make it their game too. Ask players to define details and build on what they say
 - When the GM guessed at a player's intent, or an action fizzled because no one asked: suggest the question that would have found out, and what the answer might have opened up.
 - *Next time:* "When a player reaches for something cool, ask 'how could this work?' before 'is this allowed?'"
 
-**Distinction:** Be a Fan is about how the GM treats the *characters*. Leave Their Mark is about how the GM treats the *players* as co-authors.
+**Distinction:** Let Players Leave Their Mark is when a player adds something to the world itself: a fact, a place, a custom, a piece of history. For example, a player declares that the city's bridges are tolled by the thieves' guild. Be a Fan is when a character does something inside the world, and the question is how the world reacts to it. A character trying an unexpected approach, like offering a monster a gift, is Be a Fan.
 
 ## 7. Ask, then cut to the next choice
 

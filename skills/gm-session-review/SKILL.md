@@ -96,7 +96,7 @@ The notes don't add top items or reorder them. Something the GM planned that nev
 - **Name gaps plainly, then move to the fix.** Coaching isn't the same as softening. For example: "Across the warehouse scene, the players' choices didn't change much: each plan they tried ended up at the same confrontation. That's a sign things aren't being left open. Next time a scene has a destination in mind, try preparing the situation (who's there, what they want, what happens if no one intervenes) and let the players' approach decide how it plays out."
 - **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
 - **Quote what was said, made easy to read.** Keep the speaker's words and meaning, and don't turn a demand into an offer. You can tidy a quote: drop stutters and repeated words, and fix obvious speech-to-text errors. The GM should understand the quote on one read.
-- **Give the timestamp with each quote,** copied from the transcript, if the transcript has timestamps. A tidied quote won't match the transcript word for word, so the timestamp is how the GM finds it.
+- **Don't give timestamps or line numbers.** They make the review harder to read. If the GM asks where a moment is, find it in the transcript for them.
 - **Use character names where you know them.** Refer to characters by name, not to the players' real names, even when those come up at the table. Where you couldn't tell a speaker's character, use their label from the transcript.
 - **Keep the evidence short.** The GM was at the table. One or two quotes are enough to find the moment.
 
@@ -115,7 +115,7 @@ Use this layout. Aim for about 1,000 to 1,200 words, a report the GM can read in
 
 ### 1. <Short title that states the point>
 
-**What happened.** <Two or three sentences, with one or two quotes, each followed by its timestamp.>
+**What happened.** <Two or three sentences, with one or two quotes.>
 
 **Principle.** <Principle name. Occasionally two.>
 
@@ -144,7 +144,7 @@ Here's a top item at the right length:
 
 > ### 1. The ferryman's warning never came true
 >
-> **What happened.** At the river crossing, the ferryman warned the party: "Don't drink from the wells in Hollowmere. Not this month." [07:42:10 PM] Two scenes later, Ilsa drank from the village well, and you said, "It's cold and clean. You feel refreshed." [08:15:33 PM]
+> **What happened.** At the river crossing, the ferryman warned the party: "Don't drink from the wells in Hollowmere. Not this month." Two scenes later, Ilsa drank from the village well, and you said, "It's cold and clean. You feel refreshed."
 >
 > **Principle.** Think dangerously, but telegraph.
 >

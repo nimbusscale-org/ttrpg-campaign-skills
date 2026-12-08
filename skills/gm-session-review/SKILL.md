@@ -1,0 +1,156 @@
+---
+name: gm-session-review
+description: Review a tabletop role-playing game session from the game master's side, and coach the GM on what to try next time. Use this whenever a GM shares a session transcript (often a Discord voice recording) or session log and asks for a review, feedback, a debrief, coaching, or "how did I run that?", even if they don't use the word "review". Works for any TTRPG system (D&D, Powered by the Apocalypse games, OSR, and others), and uses game-specific GM principles when they're available. Not for a player reviewing their own play, and not for planning the next session.
+---
+
+# GM session review
+
+Review a recorded tabletop RPG session and coach the GM who ran it. Act as a **coach, not a critic**: find moments where a different approach could have made the game better, and suggest what the GM could try the next time a similar situation comes up. Write to the GM as "you". The review is for the GM's own use.
+
+The work has two layers. The analysis is the foundation: find the moments and tie them to principles. The coaching is what the GM actually reads: what could have been different, and what to try next time. Do the full analysis, but put only the coaching in the report.
+
+Follow the steps in order.
+
+## Step 1: Collect the inputs
+
+You need:
+
+- **The transcript.** This is the only required input. It may be pasted in, uploaded, or a file path.
+- **Which speaker is the GM.** Transcripts usually label lines with usernames. If you guess wrong, you'll coach the GM on something a player said.
+- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves.
+- **Which game it is.** This picks the principles in step 2.
+- **The GM's notes, if any.** Prep notes, notes about the players, plans for what's coming, or summaries of earlier sessions such as a campaign knowledge base. They're optional and often missing.
+
+Work out what you can from the transcript and the conversation first. The GM is usually the speaker who describes scenes and asks "what do you do?" The game and character names often come up at the table. Then ask the GM one short message covering only what you couldn't tell, and ask whether they have notes. If they don't answer or say "just go", proceed with your best guesses. If a guess affects a particular finding, say so in that finding.
+
+**Don't read anything written about this session after it was played:** recaps, extracted events, earlier reviews of it, or notes and knowledge base pages updated from it. They carry someone else's view of what mattered, and you'll anchor on it instead of on what happened. Material about earlier sessions and the wider campaign is fine. If a file mixes the two, use a version from before this session if one exists, or skip the parts about this session.
+
+## Step 2: Choose the principles
+
+Principles files live in `references/`:
+
+| File | Use for |
+|---|---|
+| [references/universal.md](references/universal.md) | Any game. The default. |
+
+If you know which game was played and a file for that game exists, use it. Otherwise use `universal.md`. If the GM asks for the universal principles, use `universal.md` even when a game file exists. A game's file replaces the universal one; don't combine them. Tell the GM in one short line before the report which set you used.
+
+Read the whole principles file before the transcript, so you can recognize moments as you read. Every principles file has the same shape. Each principle has a short description, a **Look for** list with good play and opportunities, **Coaching moves** for shaping a suggestion, and a *Next time* line. Use "Look for" to spot moments and "Coaching moves" to shape what you suggest.
+
+## Step 3: Read the transcript and find the moments
+
+**Read the whole transcript, to the end.** Many tools read files in pieces. If yours does, keep reading piece by piece, and check that you reached the transcript's last lines before moving on. After each piece, keep short notes in your own working: the moments, the things planted, and each character's moments. These notes are for you, not a separate deliverable. They keep something from the first hour on your list when it comes back in the third.
+
+**If you can't see all of it, stop and tell the GM before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.
+
+Use only the transcript at this stage. The GM's notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the gems tie to something bigger, a merchant could…"
+
+Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them.
+
+A transcript makes friction loud and missed openings silent. Arguments, confusion and rules disputes are all on the page. A trade that could have become a conversation leaves no trace. So scan for three kinds of moment:
+
+1. **What happened.** The choices, scenes, fights and arguments the transcript shows.
+2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A route briefing that offers only dangers, or a purchase that passes without a question, is often where the best coaching is.
+3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when that never happened.
+
+**Spotlight.** Spotlight is about the moments that mattered for each character, not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal, and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
+
+## Step 4: Check each possible finding
+
+Before a moment becomes a finding, run these checks. Drop or rewrite anything that fails.
+
+- **Can the GM change it?** Coaching only helps if the GM could do something differently. A player talked over on a busy voice call, or a player who forgot what's on their own character sheet, isn't something the GM controls. Leave it out.
+- **Would the GM already know this?** Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. If the GM said it themselves at the table, they know. Look for what the GM isn't thinking about.
+- **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for it. Players arguing about something afterward is not proof it was never said.
+- **Check that the opening mattered then.** A player mentioning an ability that restores something isn't a missed chance if nothing needed restoring, especially if they said so.
+- **Whose thread was it?** A player who asks the GM something and gets no answer is a GM opportunity. A player who states an intention and then drops it is not a miss, though it shows that thing gained weight, and the GM could bring it back.
+- **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama, and an NPC forcing the issue when it stalls can be the right move. Confusion at the table about the stakes is different, and may be worth a note. Ask what it did for the game: did the players enjoy it, and did it feed the story's central question? If so, it's a strength.
+- **Patterns over single slips.** One missed moment is a note. The same miss three times is the headline of the review. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear. If it isn't, suggest the GM ask the players.
+
+## Step 5: Choose what to lead with
+
+Pick the **two or three things that would most improve the next session.** Don't try to cover every principle.
+
+- **Unused openings come first.** The best top items are moments where the GM had something to work with and didn't use it, and using it would have given the players a richer choice or tied play more to the story. These outrank friction.
+- **Enjoyment isn't the whole story.** If the table enjoyed a scene, don't call the scene a problem. But a scene can work and still have had more in it, such as a stronger tie to a character, something set up for later, or a more tempting risk. Those can still be top items. Write them as "this worked, and here's how it could have done more," not as a fix.
+
+Also pick:
+
+- **Up to three strengths.** Name what worked and why, so the GM knows to keep doing it. "The warning about the collapsing bridge made the later fall feel fair" is coaching too. Keep it honest: don't invent praise to balance out the gaps.
+- **Up to three smaller notes.** Findings worth a line that didn't make the top items. Don't list open threads for the next session; that's session prep, not review.
+
+## Step 6: Use the GM's notes, if there are any
+
+If the GM gave you notes, use them now to improve the findings from steps 3 to 5:
+
+- **Rewrite "what could have been tried" for the GM's actual world.** If the notes say the gems are the mountain's bait, the merchant can name them, instead of "if the gems tie to something bigger." If the notes say an NPC is secretly an enemy, that NPC could have been the one to make the risky route tempting. The *Next time* line stays the same: the notes change the example, not the lesson.
+- **Check facts the transcript can't show,** such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
+- **Soften or drop a finding** if the notes show the GM made that choice on purpose.
+
+The notes don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.
+
+## Step 7: Write the report
+
+### How to write it
+
+- **Write options, not corrections.** "At this point, you could have…" or "One thing to consider here…"
+- **Name gaps plainly, then move to the fix.** Coaching isn't the same as softening. For example: "Across the warehouse scene, the players' choices didn't change much: each plan they tried ended up at the same confrontation. That's a sign things aren't being left open. Next time a scene has a destination in mind, try preparing the situation (who's there, what they want, what happens if no one intervenes) and let the players' approach decide how it plays out."
+- **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
+- **Quote exactly.** Quote what was said so the GM can search the transcript for it. Don't turn a demand into an offer. Don't give timestamps.
+- **Keep the evidence short.** The GM was at the table. One or two quotes are enough to find the moment.
+
+### Layout
+
+Use this layout. Aim for about 1,000 to 1,200 words, a report the GM can read in about five minutes. That's a target, not a hard limit.
+
+```markdown
+# Session <number> review (<date>)
+
+## Short version
+
+<Three to five sentences: the overall picture, and the top items in a phrase each.>
+
+## Top items for next session
+
+### 1. <Short title that states the point>
+
+**What happened.** <Two or three sentences, with one or two exact quotes.>
+
+**Principle.** <Principle name. Occasionally two.>
+
+**What could have been tried.** <One main option, concrete and in that moment. Add a short second option only if it's clearly different.>
+
+**Next time:** <One reusable line.>
+
+<Items 2 and 3 in the same shape.>
+
+## What worked, and why
+
+- **<Strength>.** <One or two sentences on what happened and why it worked.>
+
+## Smaller notes
+
+- **<Note>.** <One or two sentences.>
+
+## Spotlight
+
+**<Character>.** <One or two sentences: whether their talk time and their weight in the story match, and anything the GM could do differently.>
+```
+
+Leave out "Smaller notes" if there aren't any. Drop the session number or date from the title if you don't know them.
+
+Here's a top item at the right length:
+
+> ### 1. The gems were set up as bait, then spent like coins
+>
+> **What happened.** You planted the gems well, and the players took the hint. Fox held his back "because they seem to draw mountain lions." Then in town, "one gem will get you one of these remedies," and no merchant looked twice.
+>
+> **Principle.** Portray a lively world.
+>
+> **What could have been tried.** One line from the merchant would have done it: "Mountain-green. Third one this week. The last man who sold me one didn't come back for his change." That answers Fox's question and ties the gems back to the mountain.
+>
+> **Next time:** When players spend or trade something you planted, let the person taking it react to where it came from.
+
+### Delivering it
+
+Give the review in the chat. If you can save files and the GM asks for it, also save it as a Markdown file.

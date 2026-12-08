@@ -1,84 +1,13 @@
-# GM Principles for Session Review
+# Universal GM principles
 
-Draft v0.4 for review. Order not final.
-
-## Purpose
-
-These seven principles are the system-agnostic core of the GM session review skill. The review acts as a **coach**, not a critic: it uses the principles to find moments in the session where a different approach could have made the game better, and suggests what the GM could try the next time a similar situation comes up.
+These seven principles work for any tabletop role-playing game. Use them when there's no principles file for the game being reviewed, or when the GM asks for the universal set.
 
 They're written to work for:
 
 - **Improvised and prepared play.** Nothing here assumes the GM is making everything up, or that they're following a script.
 - **Forgiving and lethal systems.** Danger and death are allowed. What matters is whether consequences were fair and meaningful, not whether characters survived.
 
-## Review stance: coaching on top of analysis
-
-The analysis is the foundation: find the moments, tie them to principles. The coaching is what the GM actually reads: what could have been different, and what to try next time.
-
-### How to read the session
-
-The review reads the session in two passes.
-
-**Pass 1: the transcript alone.** The transcript is the only thing the review can count on having. Read it first, in full. Find the moments, draft the findings and choose the top items from it alone. This pass always runs, and its result should work as a complete review on its own. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the gems tie to something bigger, a merchant could…"
-
-**Pass 2: the GM's notes, if there are any.** The GM may have prep notes, notes about the players, plans for what's coming, or summaries of earlier sessions such as a campaign knowledge base. They aren't guaranteed. When they exist, use them to make the pass 1 findings better:
-
-- **Rewrite "what could have been tried" for the GM's actual world.** If the notes say the gems are the mountain's bait, the merchant can name them, instead of "if the gems tie to something bigger." If the notes say an NPC is secretly an enemy, that NPC could have been the one to make the risky route tempting. The "Next time" line stays the same: the notes change the example, not the lesson.
-- **Check facts the transcript can't show,** such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
-- **Soften or drop a finding** if the notes show the GM made that choice on purpose.
-
-The notes don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.
-
-Don't read anything written about this session after it was played: recaps, extracted events, earlier reviews of it, or notes and knowledge base pages updated from it. They carry someone else's view of what mattered in this session, and the review will anchor on it instead of on what happened. Material about earlier sessions and the wider campaign is fine in pass 2. If a file mixes the two, use a version from before this session if one exists, or skip the parts about this session.
-
-### Finding the moments
-
-A transcript makes friction loud and missed openings silent. Arguments, confusion and rules disputes are all on the page. A trade that could have become a conversation leaves no trace. So the review makes three passes, not one:
-
-1. **What happened.** The choices, scenes, fights and arguments the transcript shows.
-2. **Quiet misses.** Find the moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A route briefing that offers only dangers, or a purchase that passes without a question, is often where the best coaching is.
-3. **What was planted.** List the things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when that never happened.
-
-### For each notable moment
-
-1. **What happened.** A short, neutral description. Quote what was said, so the GM can search the transcript for it. Don't give timestamps.
-2. **The principle it touches.** One, occasionally two.
-3. **What could have been tried.** One or two concrete alternatives *in that moment*, written as options, not corrections. "At this point, you could have…" or "One thing to consider here…"
-4. **Next time.** A short, reusable takeaway the GM can carry into future sessions. "When players propose a plan you didn't prepare for, try…"
-
-### Naming gaps plainly
-
-Coaching isn't the same as softening. When a principle is clearly missing, say so directly, then move straight to how to fix it. For example:
-
-> Across the warehouse scene, the players' choices didn't change much: each plan they tried ended up at the same confrontation. That's a sign things aren't being left open. Next time a scene has a destination in mind, try preparing the situation (who's there, what they want, what happens if no one intervenes) and let the players' approach decide how it plays out.
-
-- **Patterns over single slips.** One missed moment is a note. The same miss three times is the headline of the review. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear; suggest asking the players instead.
-- **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
-- **Quote exactly.** When describing what an NPC or player said, quote it or describe it precisely. Don't turn a demand into an offer.
-- **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for where it might have been. Players arguing about something afterward is not proof it was never said.
-- **Check that the opening mattered then.** Before calling something a missed opening, look in the transcript for whether it would have mattered at that moment. A player mentioning an ability that restores something isn't a missed chance if nothing needed restoring, especially if they said so.
-- **Whose thread was it?** A player who asks the GM something and gets no answer is a GM opportunity. A player who states an intention and then drops it is not a miss, though it is a sign that thing gained weight, and the GM could bring it back.
-- **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama, and an NPC forcing the issue when it stalls can be the right move. Confusion at the table about the stakes is different, and may be worth a note. Before flagging either, ask what it did for the game: did the players enjoy it, and did it feed the story's central question? If so, it's a strength.
-
-### Choosing what to lead with
-
-Lead with the two or three things that would most improve the next session. Don't try to coach on all seven principles every time. To choose them:
-
-- **Unused openings come first.** The best top items are moments where the GM had something to work with and didn't use it, and using it would have given the players a richer choice or tied play more to the story. These outrank friction.
-- **Skip what the GM already knows.** Ask: would the GM know this without being told? Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. If the GM said it themselves at the table, they know. Look for what the GM isn't thinking about.
-- **Enjoyment isn't the whole story.** If the table enjoyed a scene, that's a reason not to call the scene a problem. It doesn't mean nothing was missed: players are often polite, and a scene can work and still have had more in it, such as a stronger tie to a character, something set up for later, or a more tempting risk. Those can still be top items. Write them as "this worked, and here's how it could have done more," not as a fix.
-
-### Strengths count too
-
-Name what worked and why, so the GM knows to keep doing it. A strength explained ("the warning about the collapsing bridge made the later fall feel fair") is coaching too. Keep it honest: don't invent praise to balance out the gaps.
-
-### Spotlight
-
-Spotlight is about the moments that mattered for each character, not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal, and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight when they do.
-
-Flag a moment aimed at one character that another character took over, such as a question put to one player that a different player answered.
-
-These are indicators, not scores. If one character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
+Each principle has a short description, a **Look for** list (what good play and missed chances look like in a transcript), **Coaching moves** (how to shape a suggestion), and a *Next time* line the GM can carry into future sessions.
 
 ---
 
@@ -103,7 +32,7 @@ Routine actions and passing exchanges usually don't. The NPCs and factions that 
 - Opportunities: something with weight landing flat, like a major villain introduced generically or a hard-won success described in one dry line. Important NPCs who fight to the death for no reason, or wait passively for the PCs. Something players clearly cared about staying flat. Contradictions with earlier sessions.
 - Not an opportunity: a brief or summarized description of something minor. Don't flag it.
 
-**Judging weight:** in the first pass the review can't see the GM's prep, so it infers weight from signals: players engaging with it, it recurring across sessions, or it tying to an active thread. When unsure whether something mattered, stay silent.
+**Judging weight:** before reading the GM's notes, you can't see their prep, so infer weight from signals: players engaging with it, it recurring across sessions, or it tying to an active thread. When unsure whether something mattered, stay silent.
 
 **Coaching moves**
 
@@ -146,8 +75,6 @@ Nudge the players toward actions that aren't safe but are bold, cool or importan
 - When players asked a question and got a bare answer: suggest an answer that would also have pointed toward a bold option.
 - When the table played it safe for a long stretch: suggest a tempting opportunity that could have been put in front of them, with a clear reward and a clear danger.
 - *Next time:* "When players investigate, give them something they could act on, not just something to know."
-
-**Overlap note:** this is the invitation before a decision; Think Dangerously is the follow-through after it. They meet at the telegraph, since a warning can also be an invitation. Keep both for now and merge if reviews show they always say the same thing.
 
 ## 4. Leave things open
 

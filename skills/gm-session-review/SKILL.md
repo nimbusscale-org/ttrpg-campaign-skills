@@ -41,7 +41,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 **If you can't see all of it, stop and tell the GM before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.
 
-Use only the transcript at this stage. The GM's notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
+Use only the transcript at this stage, plus the game's rules if you have them, which help you follow what's happening at the table. The GM's other notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
 
 Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them. If the transcript has no speaker labels, work out who is speaking from context, and say in the review that some lines may be credited to the wrong person.
 

@@ -16,8 +16,8 @@ Follow the steps in order.
 You need:
 
 - **The transcript.** This is the only required input. It may be pasted in, uploaded, or a file path.
-- **Which speaker is the GM.** Transcripts usually label lines with usernames. If you guess wrong, you'll coach the GM on something a player said.
-- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves.
+- **Which speaker is the GM.** Transcripts usually label lines with usernames, though some are already labeled "GM" and by character. If you guess wrong, you'll coach the GM on something a player said.
+- **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Watch for characters who go by more than one name at the table.
 - **Which game it is.** This picks the principles in step 2.
 - **The GM's notes, if any.** Prep notes, notes about the players, plans for what's coming, or summaries of earlier sessions such as a campaign knowledge base. They're optional and often missing.
 
@@ -51,9 +51,9 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 
 1. **What happened.** The choices, scenes, fights and arguments the transcript shows.
 2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A question answered with bare facts, or a handoff that passes without a word, is often where the best coaching is.
-3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when that never happened.
+3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when it came back and that tie was never made. Something planted that never came back this session is an open thread for session prep, not a finding.
 
-**Spotlight.** Spotlight is about the moments that mattered for each character, not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal, and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
+**Spotlight.** Spotlight is about the moments that mattered for each character, not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal (count words per speaker if you can, otherwise estimate), and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
 
 ## Step 4: Check each possible finding
 
@@ -65,7 +65,7 @@ Before a moment becomes a finding, run these checks. Drop or rewrite anything th
 - **Check that the opening mattered then.** A player mentioning an ability that restores something isn't a missed chance if nothing needed restoring, especially if they said so.
 - **Whose thread was it?** A player who asks the GM something and gets no answer is a GM opportunity. A player who states an intention and then drops it is not a miss, though it shows that thing gained weight, and the GM could bring it back.
 - **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama, and an NPC forcing the issue when it stalls can be the right move. Confusion at the table about the stakes is different, and may be worth a note. Ask what it did for the game: did the players enjoy it, and did it feed the story's central question? If so, it's a strength.
-- **Patterns over single slips.** One missed moment is a note. The same miss three times is the headline of the review. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear. If it isn't, suggest the GM ask the players.
+- **Patterns over single slips.** One missed moment is a note. The same miss three times is the headline of the review, so make it a top item. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear. If it isn't, suggest the GM ask the players.
 
 ## Step 5: Choose what to lead with
 
@@ -96,7 +96,8 @@ The notes don't add top items or reorder them. Something the GM planned that nev
 - **Write options, not corrections.** "At this point, you could have…" or "One thing to consider here…"
 - **Name gaps plainly, then move to the fix.** Coaching isn't the same as softening. For example: "Across the warehouse scene, the players' choices didn't change much: each plan they tried ended up at the same confrontation. That's a sign things aren't being left open. Next time a scene has a destination in mind, try preparing the situation (who's there, what they want, what happens if no one intervenes) and let the players' approach decide how it plays out."
 - **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
-- **Quote exactly.** Quote what was said so the GM can search the transcript for it. Don't turn a demand into an offer. Don't give timestamps.
+- **Quote exactly.** Quote what was said so the GM can search the transcript for it. Don't turn a demand into an offer. You can quote a clean, exact part of a line to skip speech-to-text stutters. Don't give timestamps or line numbers.
+- **Use plain words and short sentences.** The GM may read this on a phone between sessions. Say what you mean directly, and give a concrete example rather than an abstraction.
 - **Keep the evidence short.** The GM was at the table. One or two quotes are enough to find the moment.
 
 ### Layout

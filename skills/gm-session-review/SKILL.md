@@ -51,7 +51,7 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A question answered with bare facts, or a handoff that passes without a word, is often where the best coaching is.
 3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when it came back and that tie was never made. Something planted that never came back this session is an open thread for session prep, not a finding.
 
-**Spotlight.** Spotlight is about the moments that mattered for each character (or each speaker, where you couldn't tell their character), not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal (count words per speaker if you can, otherwise estimate), and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
+**Spotlight.** Spotlight is about the moments that mattered for each character (or each speaker, where you couldn't tell their character), not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Judge narrative weight first. Then get a rough sense of how much each player talked and acted, as a second signal. Don't count words, and don't put counts in the report. Note where the two don't match. A player who talks a lot but whose moments carry little weight doesn't really have the spotlight. A player who says little can still carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
 
 ## Step 4: Check each possible finding
 
@@ -135,7 +135,7 @@ Use this layout. Aim for about 1,000 to 1,200 words, a report the GM can read in
 
 ## Spotlight
 
-**<Character, or speaker label>.** <One or two sentences: whether their talk time and their weight in the story match, and anything the GM could do differently.>
+**<Character, or speaker label>.** <One or two sentences: their weight in the story, whether how much they talked matches it, and anything the GM could do differently.>
 ```
 
 Leave out "Smaller notes" if there aren't any. Drop the session number or date from the title if you don't know them.

@@ -41,7 +41,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 **If you can't see all of it, stop and tell the GM before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.
 
-Use only the transcript at this stage, plus the game's rules if you have them, which help you follow what's happening at the table. The GM's other notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
+Find the moments from the transcript. If you have the game's rules, use them to follow what's happening at the table, but don't let them pick the moments. A rule can explain a moment. It shouldn't be the reason something becomes a finding. The GM's other notes come in step 6. The review should find the same moments, and work as a complete review, without the rules or the notes. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
 
 Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them. If the transcript has no speaker labels, work out who is speaking from context, and say in the review that some lines may be credited to the wrong person.
 
@@ -57,7 +57,7 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 
 Before a moment becomes a finding, run these checks. Drop or rewrite anything that fails.
 
-- **Is it about the rules?** The review coaches the GM on running the story and the game, not on rules accuracy. Knowing the rules helps you follow the transcript, but leave out rules mistakes, misremembered mechanics, and how a rule should have been applied. When the GM explains or restates a rule or a fixed fact of the setting, treat it as rules talk, not as the GM settling a scene. Leave it out.
+- **Is it about the rules?** The review coaches the GM on running the story and the game, not on rules accuracy. Knowing the rules helps you follow the transcript, but leave out rules mistakes, misremembered mechanics, and how a rule should have been applied. When the GM explains or restates a rule or a fixed fact of the setting, treat it as rules talk, not as the GM settling a scene. Leave it out. Don't treat a moment as important just because the rules make it a big deal, such as a permanent injury or a top roll. A moment gets its weight from what happened at the table: how the players reacted, and how it tied into the story.
 - **Can the GM change it?** Coaching only helps if the GM could do something differently. A player talked over on a busy voice call, or a player who forgot what's on their own character sheet, isn't something the GM controls. Leave it out.
 - **Would the GM already know this?** Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. If the GM said it themselves at the table, they know. Look for what the GM isn't thinking about.
 - **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for it. Players arguing about something afterward is not proof it was never said.
@@ -86,7 +86,7 @@ If the GM gave you notes, use them now to improve the findings from steps 3 to 5
 - **Check facts the transcript can't show,** such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
 - **Soften or drop a finding** if the notes show the GM made that choice on purpose.
 
-The notes don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.
+The notes, and the rules, don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.
 
 ## Step 7: Write the report
 

@@ -154,4 +154,4 @@ Here's a top item at the right length:
 
 ### Delivering it
 
-Give the full review in the chat. If you can save files and the GM asks for it, also save it as a Markdown file with the same text.
+If you can save files, save the full review as a Markdown file, and give the GM a short summary in the chat with the file's location. If you can't save files, give the full review in the chat.

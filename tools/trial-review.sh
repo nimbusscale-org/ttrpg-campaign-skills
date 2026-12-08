@@ -6,7 +6,9 @@
 # project,local` keeps the user's personal CLAUDE.md and settings out, and
 # the new folder has no auto-memory.
 #
-# Usage: tools/trial-review.sh <transcript> <out-dir> "<request to the agent>"
+# Usage: tools/trial-review.sh <transcript> <out-dir> "<request to the agent>" [extra files or folders...]
+# Extra files or folders (for example a rules folder, or GM notes) are copied
+# into the run folder next to the transcript.
 # The request should read like a GM's own message and name the transcript
 # by its file name, for example:
 #   tools/trial-review.sh ../ttrpg-transcripts/mbl/session-4-prepared.md \
@@ -15,6 +17,7 @@
 set -euo pipefail
 
 transcript=$1 out=$2 request=$3
+shift 3
 model=${MODEL:-opus} effort=${EFFORT:-high}
 repo=$(cd "$(dirname "$0")/.." && pwd)
 
@@ -22,6 +25,7 @@ work=$(mktemp -d /tmp/gm-review-run.XXXXXX)
 mkdir -p "$work/.claude/skills" "$out"
 cp -r "$repo/skills/gm-session-review" "$work/.claude/skills/"
 cp "$transcript" "$work/"
+for extra in "$@"; do cp -r "$extra" "$work/"; done
 
 cd "$work"
 claude -p "$request" \
@@ -38,5 +42,5 @@ claude -p "Separately from the review: in a few short bullets, say how you read 
   --setting-sources project,local \
   --allowedTools "Read Glob Grep Bash" > "$out/run-notes.md"
 
-cp "$work"/*.md "$out/" 2>/dev/null || true
+cp "$work/review.md" "$out/" 2>/dev/null || true
 echo "Done: $out"

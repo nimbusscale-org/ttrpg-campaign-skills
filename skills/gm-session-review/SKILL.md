@@ -57,7 +57,7 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 
 Before a moment becomes a finding, run these checks. Drop or rewrite anything that fails.
 
-- **Is it about the rules?** The review coaches the GM on running the story and the game, not on rules accuracy. Knowing the rules helps you follow the transcript, but leave out rules mistakes, misremembered mechanics, and how a rule should have been applied.
+- **Is it about the rules?** The review coaches the GM on running the story and the game, not on rules accuracy. Knowing the rules helps you follow the transcript, but leave out rules mistakes, misremembered mechanics, and how a rule should have been applied. When the GM explains or restates a rule or a fixed fact of the setting, treat it as rules talk, not as the GM settling a scene. Leave it out.
 - **Can the GM change it?** Coaching only helps if the GM could do something differently. A player talked over on a busy voice call, or a player who forgot what's on their own character sheet, isn't something the GM controls. Leave it out.
 - **Would the GM already know this?** Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. If the GM said it themselves at the table, they know. Look for what the GM isn't thinking about.
 - **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for it. Players arguing about something afterward is not proof it was never said.
@@ -102,7 +102,7 @@ The notes don't add top items or reorder them. Something the GM planned that nev
 
 ### Layout
 
-Use this layout. Aim for about 1,000 to 1,200 words, a report the GM can read in about five minutes. That's a target, not a hard limit.
+Use this layout. Aim for about 1,000 to 1,400 words, a report the GM can read in about five minutes. Treat 1,400 as the upper end.
 
 ```markdown
 # Session <number> review (<date>)

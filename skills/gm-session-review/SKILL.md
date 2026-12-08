@@ -37,6 +37,8 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 ## Step 3: Read the transcript and find the moments
 
+**Check the file's layout before you read.** Some transcript files start with a summary or recap of the session, written after it was played. Look at the headings or section markers first, and if there's a summary, skip it and start at the transcript itself. Step 1 explains why.
+
 **Read the whole transcript, to the end.** Many tools read files in pieces. If yours does, keep reading piece by piece, and check that you reached the transcript's last lines before moving on. After each piece, keep short notes in your own working: the moments, the things planted, and each character's moments. These notes are for you, not a separate deliverable. They keep something from the first hour on your list when it comes back in the third.
 
 **If you can't see all of it, stop and tell the GM before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.

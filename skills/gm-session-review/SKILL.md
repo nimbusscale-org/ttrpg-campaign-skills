@@ -33,7 +33,7 @@ Principles files live in `references/`:
 |---|---|
 | [references/universal.md](references/universal.md) | Any game. The default. |
 
-If you know which game was played and a file for that game exists, use it. Otherwise use `universal.md`. If the GM asks for the universal principles, use `universal.md` even when a game file exists. A game's file replaces the universal one; don't combine them. Tell the GM in one short line before the report which set you used.
+If you know which game was played and a file for that game exists, use it. Otherwise use `universal.md`. If the GM asks for the universal principles, use `universal.md` even when a game file exists. A game's file replaces the universal one; don't combine them. Start the review with one short line, above the title, saying which set you used.
 
 Read the whole principles file before the transcript, so you can recognize moments as you read. Every principles file has the same shape. Each principle has a short description, a **Look for** list with good play and opportunities, **Coaching moves** for shaping a suggestion, and a *Next time* line. Use "Look for" to spot moments and "Coaching moves" to shape what you suggest.
 
@@ -43,14 +43,14 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 **If you can't see all of it, stop and tell the GM before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.
 
-Use only the transcript at this stage. The GM's notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the gems tie to something bigger, a merchant could…"
+Use only the transcript at this stage. The GM's notes come in step 6, and the review should work as a complete review without them. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
 
 Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them.
 
 A transcript makes friction loud and missed openings silent. Arguments, confusion and rules disputes are all on the page. A trade that could have become a conversation leaves no trace. So scan for three kinds of moment:
 
 1. **What happened.** The choices, scenes, fights and arguments the transcript shows.
-2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A route briefing that offers only dangers, or a purchase that passes without a question, is often where the best coaching is.
+2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A question answered with bare facts, or a handoff that passes without a word, is often where the best coaching is.
 3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when that never happened.
 
 **Spotlight.** Spotlight is about the moments that mattered for each character, not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Then look at talk time as a second signal, and note where the two don't match. A player can talk a lot with few moments that mattered, or say little but carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
@@ -83,7 +83,7 @@ Also pick:
 
 If the GM gave you notes, use them now to improve the findings from steps 3 to 5:
 
-- **Rewrite "what could have been tried" for the GM's actual world.** If the notes say the gems are the mountain's bait, the merchant can name them, instead of "if the gems tie to something bigger." If the notes say an NPC is secretly an enemy, that NPC could have been the one to make the risky route tempting. The *Next time* line stays the same: the notes change the example, not the lesson.
+- **Rewrite "what could have been tried" for the GM's actual world.** If the notes say the ledger names the duke's spy, the clerk can hint at that, instead of "if the ledger matters later." If the notes say an NPC is secretly an enemy, that NPC could have been the one to offer the players a tempting shortcut. The *Next time* line stays the same: the notes change the example, not the lesson.
 - **Check facts the transcript can't show,** such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
 - **Soften or drop a finding** if the notes show the GM made that choice on purpose.
 
@@ -141,15 +141,15 @@ Leave out "Smaller notes" if there aren't any. Drop the session number or date f
 
 Here's a top item at the right length:
 
-> ### 1. The gems were set up as bait, then spent like coins
+> ### 1. The ferryman's warning never came true
 >
-> **What happened.** You planted the gems well, and the players took the hint. Fox held his back "because they seem to draw mountain lions." Then in town, "one gem will get you one of these remedies," and no merchant looked twice.
+> **What happened.** At the river crossing, the ferryman warned the party: "Don't drink from the wells in Hollowmere. Not this month." Two scenes later, Ilsa drank from the village well, and you said, "It's cold and clean. You feel refreshed."
 >
-> **Principle.** Portray a lively world.
+> **Principle.** Think dangerously, but telegraph.
 >
-> **What could have been tried.** One line from the merchant would have done it: "Mountain-green. Third one this week. The last man who sold me one didn't come back for his change." That answers Fox's question and ties the gems back to the mountain.
+> **What could have been tried.** Let the warning land. The water could taste faintly of copper, and Ilsa could wake the next morning with a fever and a dream of a drowned bell tower. That pays off the ferryman, and it gives the party a reason to ask what's wrong with Hollowmere.
 >
-> **Next time:** When players spend or trade something you planted, let the person taking it react to where it came from.
+> **Next time:** When an NPC warns about something, decide what happens if the players ignore it, and let it happen.
 
 ### Delivering it
 

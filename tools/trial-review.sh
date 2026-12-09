@@ -12,9 +12,9 @@
 # into the run folder next to the transcript.
 # The request should read like a GM's own message and name the transcript
 # by its file name, for example:
-#   tools/trial-review.sh ../ttrpg-transcripts/mbl/session-4-prepared.md \
+#   tools/trial-review.sh ~/transcripts/session-4.md \
 #     /tmp/gm-review-trial/run-4 \
-#     "I GM a Mythic Bastionland campaign. Here's session 4 (session-4-prepared.md). Can you review how I ran it? Save the review as review.md."
+#     "I GM a Mythic Bastionland campaign. Here's session 4 (session-4.md). Can you review how I ran it? Save the review as review.md."
 set -euo pipefail
 
 transcript=$1 out=$2 request=$3

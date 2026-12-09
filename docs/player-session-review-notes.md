@@ -39,5 +39,5 @@ Don't take examples in `SKILL.md` or `references/` from a session you test on. T
 
 Lessons from the first trial (a Sprawl session 1, December 2026):
 
-- **Quotes and the character reading held up.** Every quote checked out, and the reading of the character matched the player's own sense of them.
+- **Quotes held up.** Every quote checked against the transcript was real, though some were stitched together from lines split by the transcription.
 - **A "didn't react" finding missed an earlier reaction.** The top item said the character let a reveal pass. But the character had already reacted when the subject first came up, and the reveal came just before the GM ended the session. The skill now says to look for earlier reactions, and not to make a top item of a moment with no room left to act.

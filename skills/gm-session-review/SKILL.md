@@ -19,7 +19,8 @@ Don't ask the GM for anything up front. Work out what you need from the transcri
 - **Which speaker is the GM.** Transcripts may label lines with usernames, real names, or already say "GM" and use character names. Some have no speaker labels at all. The GM is usually the speaker who describes scenes and asks "what do you do?" If you guess wrong, you'll coach the GM on something a player said, so this is the one thing worth asking about: ask only if you really can't tell.
 - **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Look for clues at the table, such as the GM saying "Vayne, what do you do?" and one speaker answering. Watch for characters who go by more than one name. If you can't tell which character a speaker plays, don't guess: refer to that speaker by their label in the transcript.
 - **Which game it is.** This picks the principles in step 2. Work it out from the request, the transcript or the notes. If you can't tell, use the universal principles.
-- **The GM's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be prep notes, notes about the players, plans for what's coming, summaries of earlier sessions, a campaign knowledge base, or the game's rules. Don't ask for notes. Many reviews will have none.
+- **The GM's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be prep notes, notes about the players, plans for what's coming, summaries of earlier sessions, or a campaign knowledge base. Don't ask for notes. Many reviews will have none.
+- **The game's rules.** If you have them, look things up when you need to: to follow what's happening at the table, or to check a fact in step 6. You don't need to read them all. Don't ask for the rules.
 
 **Don't read anything written about this session after it was played:** recaps, extracted events, earlier reviews of it, or notes and knowledge base pages updated from it. They carry someone else's view of what mattered, and you'll anchor on it instead of on what happened. Material about earlier sessions and the wider campaign is fine. If a file mixes the two, use a version from before this session if one exists, or skip the parts about this session.
 
@@ -43,7 +44,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 **If you can't see all of it, stop and tell the GM before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.
 
-Find the moments from the transcript. If you have the game's rules, use them to follow what's happening at the table, but don't let them pick the moments. A rule can explain a moment. It shouldn't be the reason something becomes a finding. The GM's other notes come in step 6. The review should find the same moments, and work as a complete review, without the rules or the notes. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
+Find the moments from the transcript. If you have the game's rules, use them to follow what's happening at the table, but don't let them pick the moments. A rule can explain a moment. It shouldn't be the reason something becomes a finding. The GM's notes come in step 6. The review should find the same moments, and work as a complete review, without the rules or the notes. Without notes, don't guess what the GM intended. Phrase suggestions as conditions: "If the stolen ledger matters later, the clerk could…"
 
 Transcripts made from voice recordings have speech-to-text errors, repeated words and crosstalk. Those come from the recording, not from the GM, so don't coach on them. If the transcript has no speaker labels, work out who is speaking from context, and say in the review that some lines may be credited to the wrong person.
 
@@ -85,7 +86,7 @@ Also pick:
 If the GM gave you notes, use them now to improve the findings from steps 3 to 5:
 
 - **Rewrite "what could have been tried" for the GM's actual world.** If the notes say the ledger names the duke's spy, the clerk can hint at that, instead of "if the ledger matters later." If the notes say an NPC is secretly an enemy, that NPC could have been the one to offer the players a tempting shortcut. The *Next time* line stays the same: the notes change the example, not the lesson.
-- **Check facts the transcript can't show,** such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
+- **Check facts the transcript can't show,** using the notes or the rules, such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
 - **Soften or drop a finding** if the notes show the GM made that choice on purpose.
 
 The notes, and the rules, don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.

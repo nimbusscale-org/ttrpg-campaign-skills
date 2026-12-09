@@ -35,4 +35,9 @@ A game's file replaces `universal.md` for that game. It isn't combined with it.
 
 `SKILL=player-session-review tools/trial-review.sh <transcript> <out-dir> "<request>"` runs the skill with `claude -p` in a clean temp folder. See the GM skill's notes for how the script keeps personal settings out. The request should read like a player's own message and say which character or speaker they are.
 
-Not yet tested on real sessions. Don't take examples in `SKILL.md` or `references/` from a session you test on. The GM skill's trials showed that examples from a test session pull the agent toward that session's findings.
+Don't take examples in `SKILL.md` or `references/` from a session you test on. The GM skill's trials showed that examples from a test session pull the agent toward that session's findings.
+
+Lessons from the first trial (a Sprawl session 1, December 2026):
+
+- **Quotes and the character reading held up.** Every quote checked out, and the reading of the character matched the player's own sense of them.
+- **A "didn't react" finding missed an earlier reaction.** The top item said the character let a reveal pass. But the character had already reacted when the subject first came up, and the reveal came just before the GM ended the session. The skill now says to look for earlier reactions, and not to make a top item of a moment with no room left to act.

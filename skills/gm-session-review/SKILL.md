@@ -37,7 +37,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 ## Step 3: Read the transcript and find the moments
 
-**Check the file's layout before you read.** Some transcript files start with a summary or recap of the session, written after it was played. Look at the headings or section markers first, and if there's a summary, skip it and start at the transcript itself. Step 1 explains why.
+**Check the file's layout before you read.** Some transcript files start with a summary or recap of the session, written after it was played. List only the headings or section markers first, without the text under them, and if there's a summary, skip it and start at the transcript itself. Step 1 explains why.
 
 **Read the whole transcript, to the end.** Many tools read files in pieces. If yours does, keep reading piece by piece, and check that you reached the transcript's last lines before moving on. After each piece, keep short notes in your own working: the moments, the things planted, and each character's moments. These notes are for you, not a separate deliverable. They keep something from the first hour on your list when it comes back in the third.
 
@@ -51,7 +51,7 @@ A transcript makes friction loud and missed openings silent. Arguments, confusio
 
 1. **What happened.** The choices, scenes, fights and arguments the transcript shows.
 2. **Quiet misses.** Moments where the GM handed something to the players: answered a question, described the options, completed a trade, or let something get used or spent. For each, ask what else that moment could have carried. A question answered with bare facts, or a handoff that passes without a word, is often where the best coaching is.
-3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, especially when players use it, spend it or ask about it, that's a chance to tie it back to where it came from. Note when it came back and that tie was never made. Something planted that never came back this session is an open thread for session prep, not a finding.
+3. **What was planted.** Things introduced that could matter later: a strange object, a rumor, a warning, an odd event. Follow each one through the session. Each time it comes back, that's a chance to tie it back to where it came from. It comes back when players use it, spend it or ask about it, and also when the person, place or thing it's about shows up in a scene. Note when it came back and that tie was never made. Something planted whose subject never showed up again this session is an open thread for session prep, not a finding.
 
 **Spotlight.** Spotlight is about the moments that mattered for each character (or each speaker, where you couldn't tell their character), not how much each player talked. For each character, list their moments: scenes built around them, choices that changed where the story went, and moments that drew on their traits, history or relationships. Judge narrative weight first. Then get a rough sense of how much each player talked and acted, as a second signal. Don't count words, and don't put counts in the report. Note where the two don't match. A player who talks a lot but whose moments carry little weight doesn't really have the spotlight. A player who says little can still carry real weight. Also note a moment aimed at one character that another character took over, such as a question put to one player that a different player answered. These are indicators, not scores. If a character was out of the action, the coaching is either a way to bring them in next time, or a suggestion to ask the player whether it matters to them.
 
@@ -61,18 +61,18 @@ Before a moment becomes a finding, run these checks. Drop or rewrite anything th
 
 - **Is it about the rules?** The review coaches the GM on running the story and the game, not on rules accuracy. Knowing the rules helps you follow the transcript, but leave out rules mistakes, misremembered mechanics, and how a rule should have been applied. When the GM explains or restates a rule or a fixed fact of the setting, treat it as rules talk, not as the GM settling a scene. Leave it out. Don't treat a moment as important just because the rules make it a big deal, such as a permanent injury or a top roll. A moment gets its weight from what happened at the table: how the players reacted, and how it tied into the story.
 - **Can the GM change it?** Coaching only helps if the GM could do something differently. A player talked over on a busy voice call, or a player who forgot what's on their own character sheet, isn't something the GM controls. Leave it out.
-- **Would the GM already know this?** Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. If the GM said it themselves at the table, they know. Look for what the GM isn't thinking about.
+- **Would the GM already know this?** Keeping rules talk short, or not running late, are things every GM knows. Telling them is like telling someone to diet and exercise. Look for what the GM isn't thinking about. When a problem came up at the table, it doesn't matter who pointed it out. Focus on how it could be handled. If nothing was done about it, coach a way to handle it. If it was already handled, leave it out, unless it was a big part of the session and the principles suggest other good ways to handle it. You can mention in passing how the problem came to light, but spend the words on what to try.
 - **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for it. Players arguing about something afterward is not proof it was never said.
 - **Check that the opening mattered then.** A player mentioning an ability that restores something isn't a missed chance if nothing needed restoring, especially if they said so.
 - **Whose thread was it?** A player who asks the GM something and gets no answer is a GM opportunity. A player who states an intention and then drops it is not a miss, though it shows that thing gained weight, and the GM could bring it back.
 - **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama, and an NPC forcing the issue when it stalls can be the right move. Confusion at the table about the stakes is different, and may be worth a note. Ask what it did for the game: did the players enjoy it, and did it feed the story's central question? If so, it's a strength.
-- **Patterns over single slips.** One missed moment is a note. The same miss three times is the headline of the review, so make it a top item. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear. If it isn't, suggest the GM ask the players.
+- **Patterns over single slips.** One missed moment is a note. The same miss three times earns a place in the top items. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear. If it isn't, suggest the GM ask the players.
 
 ## Step 5: Choose what to lead with
 
-Pick the **two or three things that would most improve the next session.** Don't try to cover every principle.
+Pick the **two or three things that would most improve the next session.** Don't try to cover every principle. Put the one that would help most first.
 
-- **Unused openings come first.** The best top items are moments where the GM had something to work with and didn't use it, and using it would have given the players a richer choice or tied play more to the story. These outrank friction.
+- **Unused openings beat friction.** The best top items are moments where the GM had something to work with and didn't use it, and using it would have given the players a richer choice or tied play more to the story.
 - **Enjoyment isn't the whole story.** If the table enjoyed a scene, don't call the scene a problem. But a scene can work and still have had more in it, such as a stronger tie to a character, something set up for later, or a more tempting risk. Those can still be top items. Write them as "this worked, and here's how it could have done more," not as a fix.
 
 Also pick:
@@ -99,12 +99,12 @@ The notes, and the rules, don't add top items or reorder them. Something the GM 
 - **Be specific.** Tie every point to a moment in the transcript. "Leave more room for players" is not useful. "When Mara offered to forge the seal, that was an opening to let her plan work" is.
 - **Quote what was said, made easy to read.** Keep the speaker's words and meaning, and don't turn a demand into an offer. You can tidy a quote: drop stutters and repeated words, and fix obvious speech-to-text errors. The GM should understand the quote on one read.
 - **Don't give timestamps or line numbers.** They make the review harder to read. If the GM asks where a moment is, find it in the transcript for them.
-- **Use character names where you know them.** Refer to characters by name, not to the players' real names, even when those come up at the table. Where you couldn't tell a speaker's character, use their label from the transcript.
+- **Use character names where you know them.** Refer to characters by name, not to the players' real names, even when those come up at the table. When a player speaks as themselves rather than in character, credit them as that character's player, such as "Vayne's player". Where you couldn't tell a speaker's character, use their label from the transcript.
 - **Keep the evidence short.** The GM was at the table. One or two quotes are enough to find the moment.
 
 ### Layout
 
-Use this layout. Aim for about 1,000 to 1,400 words, a report the GM can read in about five minutes. Treat 1,400 as the upper end.
+Use this layout. Aim for about 1,000 to 1,400 words, a report the GM can read in about five minutes. Treat 1,400 as the upper end. The count includes headings.
 
 ```markdown
 # Session <number> review (<date>)

@@ -49,3 +49,10 @@ Second run on the same session, after the fixes above:
 - **Steady across both runs:** the bench scene as the high point, the under sector as the character's past going unremarked, and the thin link with one other character.
 - **It skimmed the talk after the game ended.** That's where players often say how the session felt to them, so the skill now says to read it.
 - **It used a joke as evidence of a stance.** The skill now says not to.
+
+Third run, on a later session (session 3), with all four session transcripts and the rules in the folder, and a casual request that didn't name the file:
+
+- **It found the right transcript** and used the earlier sessions only as background.
+- **Reading the post-game talk paid off.** The player said after the game that the character's "let's just go in and fight" call was a mistake. The review made that its first top item, as the skill's rule on the player's own worries says.
+- **A keyword search hit the file's summary.** The skill now says to ignore matches inside a summary.
+- **Open: the player's rules talk at the table.** The player often stepped out of the game to explain rules or suggest moves, including in other players' scenes, and the GM welcomed it. The review gave it one light line under Spotlight. It's not yet clear whether that belongs in the review at all.

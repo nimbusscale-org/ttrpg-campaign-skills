@@ -1,0 +1,38 @@
+# player-session-review: design notes
+
+Notes for people working on the skill. The agent running the skill doesn't read this file.
+
+## What the skill is for
+
+A player runs it on their own play. It isn't meant for a GM reviewing their players. The skill doesn't try to block that. Instead, it writes every review as if the player will read it: it speaks to the player as "you", stays in a coaching tone, and never ranks the player against others. That way, a review run by someone else still holds nothing that would shame the player.
+
+The review covers one player. The GM and the other players appear only where they touch that player's play. It doesn't review the GM's running or the other players' play. The gm-session-review skill covers the GM.
+
+## Decisions so far
+
+- **Five principles.** Want something, Show it through choices, Roll with the punches, Play as a team, and Leave your mark. They draw on Chasing Adventure's player principles, PbtA games and improv. Leave your mark mirrors the GM skill's Let Players Leave Their Mark, so the two skills read as a pair.
+- **No "take exciting risks" principle.** Chasing Adventure can ask for boldness because its characters only die when the player allows it. In a lethal game, caution is often the smart play, and the principle would coach a cautious character to be someone else. The useful part, not shielding the character from every complication, is folded into Roll with the punches.
+- **Coach how the character is played, not who they are.** The review never asks a character to be braver, kinder or more talkative. The exception: the player is responsible for a character with a reason to be in the story and to work with the group. "That's what my character would do" doesn't excuse a character who pulls against the group.
+- **How much a player may invent depends on the table.** The universal principles only coach inventing world facts when the session shows the table allows it. A game's own principles file can widen this, for example for a PbtA game where players are expected to invent freely.
+- **No speaking-time numbers.** Spotlight is judged by which moments mattered, the same way the GM skill does it. The review does point out when the player took over other players' moments. It never coaches a quiet player to talk more for its own sake.
+- **The player's intentions come last.** The review reads the player's notes on their character after the transcript. That way it finds how the character came across before comparing that with what the player meant.
+
+## Adding principles for a game
+
+1. Create `skills/player-session-review/references/<game>.md`, for example `chasing-adventure.md`.
+2. Give each principle the same shape as `universal.md`: a short description, a **Look for** list (good play and opportunities), **Coaching moves**, and a *Next time* line. The review steps in `SKILL.md` rely on that shape.
+3. Say how much players at this game's tables usually add to the world, so Leave your mark is tuned for it.
+4. Add a row for the file to the table in step 2 of `SKILL.md`.
+
+A game's file replaces `universal.md` for that game. It isn't combined with it.
+
+## Open questions
+
+- **How much a player may invent.** The universal default is careful on purpose. Trials should check that it doesn't make the review timid at shared-story tables, and that it doesn't push players to invent at GM-led ones.
+- **Where the character rule draws the line.** Trials should check that a cautious, quiet or prickly character isn't coached to change, and that a character who pulls against the group is still called out.
+
+## Testing
+
+`SKILL=player-session-review tools/trial-review.sh <transcript> <out-dir> "<request>"` runs the skill with `claude -p` in a clean temp folder. See the GM skill's notes for how the script keeps personal settings out. The request should read like a player's own message and say which character or speaker they are.
+
+Not yet tested on real sessions. Don't take examples in `SKILL.md` or `references/` from a session you test on. The GM skill's trials showed that examples from a test session pull the agent toward that session's findings.

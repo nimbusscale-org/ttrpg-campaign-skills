@@ -1,16 +1,17 @@
 # ttrpg-campaign-skills
 
-Agent skills for people who run tabletop role-playing games. Each skill is a folder with a `SKILL.md` file, in the open Agent Skills format, so it works in Claude Code, Codex, Claude.ai and ChatGPT.
+Agent skills for people who run and play tabletop role-playing games. Each skill is a folder with a `SKILL.md` file, in the open Agent Skills format, so it works in Claude Code, Codex, Claude.ai and ChatGPT.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
 | [gm-session-review](skills/gm-session-review/SKILL.md) | Reviews a recorded session from the GM's side and coaches the GM on what to try next time. Works with any game system. Give it a session transcript (for example a Discord voice recording) and ask something like "Can you review how I ran this session?" If the game's rules or your prep notes are in the same folder or project, it uses them to sharpen its suggestions. |
+| [player-session-review](skills/player-session-review/SKILL.md) | Reviews a recorded session from one player's side: how your character came across, and what you could try next time. It's meant for players reviewing their own play, not for GMs reviewing their players. Works with any game system. Give it a session transcript, tell it which speaker or character is you, and ask something like "How did I play this session?" If notes on your character, such as a backstory or what you intend for them, are in the same folder or project, it compares them with how the character came across. |
 
 ## Install
 
-First get a copy of the skill folder: clone this repository, or download it as a ZIP from GitHub and unzip it. Each skill lives in `skills/<skill-name>/`. Copy the whole folder, not just `SKILL.md`, because the skill reads files in its `references/` folder.
+First get a copy of the skill folders: clone this repository, or download it as a ZIP from GitHub and unzip it. Each skill lives in `skills/<skill-name>/`. Copy the whole folder, not just `SKILL.md`, because the skill reads files in its `references/` folder. The steps below use `gm-session-review`. For the player skill, use `player-session-review` in its place.
 
 Menu names in the apps change often. If a step below doesn't match what you see, look for "Skills" in the app's sidebar or settings.
 
@@ -23,7 +24,7 @@ mkdir -p ~/.claude/skills
 cp -r skills/gm-session-review ~/.claude/skills/
 ```
 
-To use it in one project only, copy it into that project's `.claude/skills/` folder instead. Claude uses the skill when you ask for a session review. You can also start it directly with `/gm-session-review`.
+To use it in one project only, copy it into that project's `.claude/skills/` folder instead. Claude uses the skill when you ask for a session review. You can also start it directly with `/gm-session-review` or `/player-session-review`.
 
 ### Codex
 
@@ -63,5 +64,5 @@ ChatGPT scans an uploaded skill before it becomes available.
 
 ## For contributors
 
-- `docs/gm-session-review-notes.md` has design notes and lessons from testing the review skill.
-- `tools/trial-review.sh` runs one clean test of the review skill with `claude -p`, away from your personal settings and memory.
+- `docs/gm-session-review-notes.md` and `docs/player-session-review-notes.md` have design notes and lessons from testing each skill.
+- `tools/trial-review.sh` runs one clean test of a review skill with `claude -p`, away from your personal settings and memory. Set `SKILL=player-session-review` to test the player skill.

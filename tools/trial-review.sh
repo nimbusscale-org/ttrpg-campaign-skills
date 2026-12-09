@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Run one clean trial of the gm-session-review skill with `claude -p`.
+# Run one clean trial of a review skill with `claude -p`.
+# Set SKILL to pick which skill to test (default: gm-session-review), for
+# example SKILL=player-session-review.
 #
 # The run happens in a fresh temp folder that holds only a copy of the skill
 # (as a project skill) and a copy of the transcript. `--setting-sources
@@ -8,23 +10,28 @@
 # servers, such as the runner's claude.ai connectors.
 #
 # Usage: tools/trial-review.sh <transcript> <out-dir> "<request to the agent>" [extra files or folders...]
-# Extra files or folders (for example a rules folder, or GM notes) are copied
-# into the run folder next to the transcript.
-# The request should read like a GM's own message and name the transcript
-# by its file name, for example:
+# Extra files or folders (for example a rules folder, GM notes, or a player's
+# character notes) are copied into the run folder next to the transcript.
+# The request should read like the GM's or player's own message and name the
+# transcript by its file name, for example:
 #   tools/trial-review.sh ~/transcripts/session-4.md \
 #     /tmp/gm-review-trial/run-4 \
 #     "I GM a Mythic Bastionland campaign. Here's session 4 (session-4.md). Can you review how I ran it? Save the review as review.md."
+#   SKILL=player-session-review tools/trial-review.sh ~/transcripts/session-4.md \
+#     /tmp/player-review-trial/run-4 \
+#     "I play Ilsa in a Mythic Bastionland campaign. Here's session 4 (session-4.md). How did I play? Save the review as review.md."
 set -euo pipefail
 
 transcript=$1 out=$2 request=$3
 shift 3
-model=${MODEL:-opus} effort=${EFFORT:-high}
+skill=${SKILL:-gm-session-review} model=${MODEL:-opus} effort=${EFFORT:-high}
 repo=$(cd "$(dirname "$0")/.." && pwd)
 
-work=$(mktemp -d /tmp/gm-review-run.XXXXXX)
+[ -d "$repo/skills/$skill" ] || { echo "No such skill: $skill" >&2; exit 1; }
+
+work=$(mktemp -d "/tmp/$skill-run.XXXXXX")
 mkdir -p "$work/.claude/skills" "$out"
-cp -r "$repo/skills/gm-session-review" "$work/.claude/skills/"
+cp -r "$repo/skills/$skill" "$work/.claude/skills/"
 cp "$transcript" "$work/"
 for extra in "$@"; do cp -r "$extra" "$work/"; done
 

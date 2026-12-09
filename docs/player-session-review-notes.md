@@ -42,3 +42,10 @@ Lessons from the first trial (a Sprawl session 1, December 2026):
 - **Quotes held up.** Every quote checked against the transcript was real, though some were stitched together from lines split by the transcription.
 - **A "didn't react" finding missed an earlier reaction.** The top item said the character let a reveal pass. But the character had already reacted when the subject first came up, and the reveal came just before the GM ended the session. The skill now says to look for earlier reactions, and not to make a top item of a moment with no room left to act.
 - **Early sessions need a gentler comparison.** The player pointed out that in a first session, players are still feeling out the character, so play often differs from what was said at character creation. The comparison was fair but read as a list of what didn't show. The skill now treats early differences as the character finding their shape.
+
+Second run on the same session, after the fixes above:
+
+- **The fixes worked.** It credited the character's earlier reaction, treated planned threads as "not come up yet", and used the player's spelling of names.
+- **Steady across both runs:** the bench scene as the high point, the under sector as the character's past going unremarked, and the thin link with one other character.
+- **It skimmed the talk after the game ended.** That's where players often say how the session felt to them, so the skill now says to read it.
+- **It used a joke as evidence of a stance.** The skill now says not to.

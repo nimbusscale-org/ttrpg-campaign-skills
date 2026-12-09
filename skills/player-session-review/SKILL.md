@@ -44,7 +44,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 **Check the file's layout before you read.** Some transcript files start with a summary or recap of the session, written after it was played. List only the headings or section markers first, without the text under them, and if there's a summary, skip it and start at the transcript itself. Step 1 explains why.
 
-**Read the whole transcript, to the end.** Many tools read files in pieces. If yours does, keep reading piece by piece, and check that you reached the transcript's last lines before moving on. After each piece, keep short notes in your own working: the player's moments, what their character showed, the threads tied to their character, and how they interacted with each other character. These notes are for you, not a separate deliverable. They keep something from the first hour on your list when it comes back in the third.
+**Read the whole transcript, to the end.** Many tools read files in pieces. If yours does, keep reading piece by piece, and check that you reached the transcript's last lines before moving on. That includes the talk after the GM ends the game. It's mostly out of character, but players often say there how they felt about the session or their character, and step 5 gives those worries priority. After each piece, keep short notes in your own working: the player's moments, what their character showed, the threads tied to their character, and how they interacted with each other character. These notes are for you, not a separate deliverable. They keep something from the first hour on your list when it comes back in the third.
 
 **If you can't see all of it, stop and tell the player before reviewing.** For example, some apps only let you search a large upload. Say something like: "I can only see parts of this transcript. Paste it in two halves, or use a tool that can read the whole file." A review of half a session would look complete but miss things.
 
@@ -113,7 +113,7 @@ If you have notes on the character, use them now:
 - **Check facts the transcript can't show,** such as what a character's ability does or who someone from their past is.
 - **Soften or drop a finding** if the notes show the player made that choice on purpose.
 
-The notes don't add top items or reorder them. Something the player planned that never came up at the table isn't a finding on its own, unless it shows up in the comparison above.
+The notes don't add top items or reorder them. They can deepen an item the transcript already supports, such as explaining why a place the session went matters to the character. Something the player planned that never came up at the table isn't a finding on its own, unless it shows up in the comparison above.
 
 ## Step 7: Write the report
 
@@ -125,6 +125,7 @@ The notes don't add top items or reorder them. Something the player planned that
 - **Quote what was said, made easy to read.** Keep the speaker's words and meaning. You can tidy a quote: drop stutters and repeated words, and fix obvious speech-to-text errors. If a quote has someone's real name in it, swap in the character's name in brackets, such as "[Ilsa], what do you do?"
 - **Don't give timestamps or line numbers.** They make the review harder to read. If the player asks where a moment is, find it in the transcript for them.
 - **Use character names where you know them.** Spell them the way the player does, even when the transcript spells them differently. Refer to the other characters by name, not to the players' real names. Where you couldn't tell a speaker's character, use their label from the transcript.
+- **Don't use a joke as evidence of a serious stance.** A line played for laughs, even in character, shows the character's humor, not their position. Quote it as evidence only if the table took it seriously.
 - **Keep the evidence short.** The player was at the table. One or two quotes are enough to find the moment.
 
 ### Layout

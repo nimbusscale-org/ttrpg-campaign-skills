@@ -8,13 +8,15 @@
 # servers, such as the runner's claude.ai connectors.
 #
 # Usage: tools/trial-review.sh <transcript> <out-dir> "<request to the agent>" [extra files or folders...]
-# Extra files or folders (for example a rules folder, or GM notes) are copied
-# into the run folder next to the transcript.
-# The request should read like a GM's own message and name the transcript
-# by its file name, for example:
+# Extra files or folders (for example a rules folder, GM notes, or earlier
+# sessions' transcripts) are copied into the run folder next to the transcript.
+# The request should read like a GM's own message, for example:
 #   tools/trial-review.sh ~/transcripts/session-4.md \
 #     /tmp/gm-review-trial/run-4 \
-#     "I GM a Mythic Bastionland campaign. Here's session 4 (session-4.md). Can you review how I ran it? Save the review as review.md."
+#     "Can you help me review the most recent session?" \
+#     ~/transcripts/session-1.md ~/transcripts/session-2.md ~/transcripts/session-3.md
+# Any Markdown file the agent creates in the run folder is copied to <out-dir>,
+# whatever it names it.
 set -euo pipefail
 
 transcript=$1 out=$2 request=$3
@@ -29,6 +31,7 @@ cp "$transcript" "$work/"
 for extra in "$@"; do cp -r "$extra" "$work/"; done
 
 cd "$work"
+touch "$work/.run-start"
 claude -p "$request" \
   --model "$model" --effort "$effort" \
   --setting-sources project,local --strict-mcp-config \
@@ -43,5 +46,6 @@ claude -p "Separately from the review: in a few short bullets, say how you read 
   --setting-sources project,local --strict-mcp-config \
   --allowedTools "Read Glob Grep Bash" > "$out/run-notes.md"
 
-cp "$work/review.md" "$out/" 2>/dev/null || true
+find "$work" -path "$work/.claude" -prune -o -type f -name '*.md' \
+  -newer "$work/.run-start" -exec cp {} "$out/" \;
 echo "Done: $out"

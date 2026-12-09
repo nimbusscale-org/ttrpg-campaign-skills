@@ -2,6 +2,8 @@
 
 These seven principles work for any tabletop role-playing game. Use them when there's no principles file for the game being reviewed, or when the GM asks for the universal set.
 
+Use only these seven principles. Many rulebooks have their own advice for the GM, such as a list of principles or a chapter on running the game. Leave that advice out, whether it's in files you can see or something you already know about the game. Don't judge the GM against it, and don't name its principles in the review.
+
 They're written to work for:
 
 - **Improvised and prepared play.** Nothing here assumes the GM is making everything up, or that they're following a script.

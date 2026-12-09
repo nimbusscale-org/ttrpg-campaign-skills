@@ -31,7 +31,7 @@ Principles files live in `references/`:
 |---|---|
 | [references/universal.md](references/universal.md) | Any game. The default. |
 
-If you know which game was played and a file for that game exists, use it. Otherwise use `universal.md`. If the GM asks for the universal principles, use `universal.md` even when a game file exists. A game's file replaces the universal one; don't combine them. Start the review with one short line, above the title, saying which set you used.
+If you know which game was played and a file for that game exists in `references/`, use it. Otherwise use `universal.md`. A game's rulebook doesn't count as a principles file, even if it has a chapter of advice for the GM. If the GM asks for the universal principles, use `universal.md` even when a game file exists. A game's file replaces the universal one; don't combine them. Start the review with one short line, above the title, saying which set you used.
 
 Read the whole principles file before the transcript, so you can recognize moments as you read. Every principles file has the same shape. Each principle has a short description, a **Look for** list with good play and opportunities, **Coaching moves** for shaping a suggestion, and a *Next time* line. Use "Look for" to spot moments and "Coaching moves" to shape what you suggest.
 

@@ -71,7 +71,7 @@ Before a moment becomes a finding, run these checks. Drop or rewrite anything th
 
 ## Step 5: Choose what to lead with
 
-Pick the **two or three things that would most improve the next session.** Don't try to cover every principle. Put the one that would help most first.
+Pick the **two or three things that would most improve the next session.** Don't try to cover every principle. Put the one that would help most first. Each top item should be a different problem. If two findings would be fixed the same way, make them one item.
 
 - **Unused openings beat friction.** The best top items are moments where the GM had something to work with and didn't use it, and using it would have given the players a richer choice or tied play more to the story.
 - **Enjoyment isn't the whole story.** If the table enjoyed a scene, don't call the scene a problem. But a scene can work and still have had more in it, such as a stronger tie to a character, something set up for later, or a more tempting risk. Those can still be top items. Write them as "this worked, and here's how it could have done more," not as a fix.

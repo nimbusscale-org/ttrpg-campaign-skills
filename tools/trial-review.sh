@@ -38,7 +38,7 @@ claude -p "$request" \
 session=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["session_id"])' "$out/result.json")
 
 # Ask for run notes in a follow-up turn, so the review itself is untouched.
-claude -p "Separately from the review: in a few short bullets, say how you read the transcript (how many pieces, and whether you confirmed you reached the last line), which principles file you used, the review's approximate word count, and anywhere the skill's instructions were unclear or hard to follow." \
+claude -p "Separately from the review: in a few short bullets, say how you read the transcript (how many pieces, and whether you confirmed you reached the last line), which principles file you used, the review's approximate word count, anywhere the skill's instructions were unclear or hard to follow, and for each top item, which principle and **Look for** line it matched, whether anything besides the principle put it in the top items, and which items you swapped out and why." \
   --resume "$session" --model "$model" --effort "$effort" \
   --setting-sources project,local --strict-mcp-config \
   --allowedTools "Read Glob Grep Bash" > "$out/run-notes.md"

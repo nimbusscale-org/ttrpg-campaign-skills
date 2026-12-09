@@ -1,0 +1,25 @@
+# gm-session-review: design notes
+
+Notes for people working on the skill. The agent running the skill doesn't read this file.
+
+## Adding principles for a game
+
+1. Create `skills/gm-session-review/references/<game>.md`, for example `the-sprawl.md`.
+2. Give each principle the same shape as `universal.md`: a short description, a **Look for** list (good play and opportunities), **Coaching moves**, and a *Next time* line. The review steps in `SKILL.md` rely on that shape.
+3. Add a row for the file to the table in step 2 of `SKILL.md`.
+
+A game's file replaces `universal.md` for that game. It isn't combined with it.
+
+## Open questions
+
+- **Encourage exciting risks vs. Think dangerously, but telegraph.** Encourage Exciting Risks is the invitation before a decision; Think Dangerously is the follow-through after it. They meet at the telegraph, since a warning can also be an invitation. Keep both for now and merge if reviews show they always say the same thing.
+
+## Testing
+
+`tools/trial-review.sh` runs the skill with `claude -p` in a fresh temp folder that holds only the skill, the transcript, and any extra files you pass (such as a rules folder). It keeps the runner's personal `CLAUDE.md`, settings and memory out, so the output shows the skill's own behavior.
+
+Lessons from the first trials (Mythic Bastionland sessions 4 and 5, December 2026):
+
+- **Don't take examples from a session you test on.** The original rubric's examples came from session 5. They pointed the agent at two of that session's findings (the gems, and a route briefing that offered only dangers). Once they were replaced with invented examples, the route briefing finding showed up in only one of five runs.
+- **Which items reach the top varies a lot from run to run.** Strengths and the strongest findings are steady. The third top item often changes. Judge the skill on several runs, not one.
+- **Rules pull toward mechanics.** With a rulebook available, one run promoted moments that only mattered under the rules (a permanent scar, a top roll). The skill now says findings come from the transcript, and rules only help follow it.

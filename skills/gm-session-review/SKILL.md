@@ -66,7 +66,7 @@ Before a moment becomes a finding, run these checks. Drop or rewrite anything th
 - **Check before calling something missing.** Before saying a warning, a term or a piece of information was never given, search the transcript for it. Players arguing about something afterward is not proof it was never said.
 - **Check that the opening mattered then.** A player mentioning an ability that restores something isn't a missed chance if nothing needed restoring, especially if they said so.
 - **Whose thread was it?** A player who asks the GM something and gets no answer is a GM opportunity. A player who states an intention and then drops it is not a miss, though it shows that thing gained weight, and the GM could bring it back.
-- **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama, and an NPC forcing the issue when it stalls can be the right move. Confusion at the table about the stakes is different, and may be worth a note. Ask what it did for the game: did the players enjoy it, and did it feed the story's central question? If so, it's a strength.
+- **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama, and an NPC forcing the issue when it stalls can be the right move. Confusion at the table about the stakes is different, and may be worth a note. Ask what it did for the game: did the players enjoy it, and did it feed the story's central question? If so, it's a strength, unless the GM voiced a worry about it. Then it goes to step 5 as a possible top item.
 - **Patterns over single slips.** One missed moment is a note. The same miss three times earns a place in the top items. A player's offhand remark ("we keep doing this") isn't evidence of a pattern unless its tone is clear. If it isn't, suggest the GM ask the players.
 
 ## Step 5: Choose what to lead with
@@ -74,7 +74,8 @@ Before a moment becomes a finding, run these checks. Drop or rewrite anything th
 Pick the **two or three things that would most improve the next session.** Don't try to cover every principle. Put the one that would help most first. Each top item should be a different problem. If two findings would be fixed the same way, make them one item.
 
 - **Unused openings beat friction.** The best top items are moments where the GM had something to work with and didn't use it, and using it would have given the players a richer choice or tied play more to the story.
-- **Enjoyment isn't the whole story.** If the table enjoyed a scene, don't call the scene a problem. But a scene can work and still have had more in it, such as a stronger tie to a character, something set up for later, or a more tempting risk. Those can still be top items. Write them as "this worked, and here's how it could have done more," not as a fix.
+- **The GM's own worries get priority.** When the GM says, at the table or in a debrief, that something didn't work, or wonders what they could have done, they're asking for coaching. Give it high priority for a top item, even if the players say they enjoyed it. Players are often kind about a game, and the GM's own sense of how it went is the bar. Check what the GM did next. If they found a fix and kept using it, it's handled. If they named the problem and carried on the same way, it's still open.
+- **Enjoyment isn't the whole story.** If the table enjoyed a scene and the GM didn't voice a worry about it, don't call the scene a problem. But a scene can work and still have had more in it, such as a stronger tie to a character, something set up for later, or a more tempting risk. Those can still be top items. Write them as "this worked, and here's how it could have done more," not as a fix.
 
 Also pick:
 

@@ -20,7 +20,8 @@ Don't ask the GM for anything up front. Work out what you need from the transcri
 - **Which player plays which character.** Spotlight is judged per character, and players speak both in character and as themselves. Look for clues at the table, such as the GM saying "Vayne, what do you do?" and one speaker answering. Watch for characters who go by more than one name. If you can't tell which character a speaker plays, don't guess: refer to that speaker by their label in the transcript.
 - **Which game it is.** This picks the principles in step 2. Work it out from the request, the transcript or the notes. If you can't tell, use the universal principles.
 - **The GM's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be prep notes, notes about the players, plans for what's coming, summaries of earlier sessions, or a campaign knowledge base. Don't ask for notes. Many reviews will have none.
-- **Earlier sessions' transcripts.** If you have them, look things up when this session refers back to an earlier one: a player mentioning last session, a returning NPC, or a thread that started before. You don't need to read them all, and they aren't part of the review. Transcripts of later sessions were written after this one, so don't read them.
+- **Earlier sessions' transcripts.** If you have them, look things up when this session refers back to an earlier one: a player mentioning last session, a returning NPC, or a thread that started before. **Never read them in full.** Read only this session's transcript in full, and search the earlier ones for specific things. They aren't part of the review. Transcripts of later sessions were written after this one, so don't read them.
+- **Earlier reviews.** Reviews of earlier sessions of the same campaign, if you have them. They're usually saved as Markdown files titled "Session <n> review". Don't open them until step 6. Then read the most recent one in full. Search older ones when you need to. Also look in the GM's notes and your memories for anything the GM said about an earlier review, such as a finding they disagreed with.
 - **The game's rules.** If you have them, look things up when you need to: to follow what's happening at the table, or to check a fact in step 6. You don't need to read them all. Don't ask for the rules. Adventure material in the rules that the GM ran this session, such as a myth, a published scenario or a module's characters, counts as prep for step 6. Mechanics and random tables stay rules. GMs often change or flesh out published material, so where the GM's own notes and the published material disagree, go with the notes.
 
 **Don't read anything written about this session after it was played:** recaps, extracted events, earlier reviews of it, or notes and knowledge base pages updated from it. They carry someone else's view of what mattered, and you'll anchor on it instead of on what happened. Material about earlier sessions and the wider campaign is fine. If a file mixes the two, use a version from before this session if one exists, or skip the parts about this session.
@@ -85,7 +86,9 @@ Also pick:
 - **Up to three strengths.** Name what worked and why, so the GM knows to keep doing it. "The warning about the collapsing bridge made the later fall feel fair" is coaching too. Keep it honest: don't invent praise to balance out the gaps.
 - **Up to three smaller notes.** Findings worth a line that didn't make the top items. Don't list open threads for the next session; that's session prep, not review.
 
-## Step 6: Use the GM's notes, if there are any
+## Step 6: Use the GM's notes and earlier reviews, if there are any
+
+Do this only after you've chosen what to lead with from this session's transcript. That way this session gets a fresh look, instead of a repeat of what earlier reviews found.
 
 If the GM gave you notes, use them now to improve the findings from steps 3 to 5:
 
@@ -93,7 +96,14 @@ If the GM gave you notes, use them now to improve the findings from steps 3 to 5
 - **Check facts the transcript can't show,** using the notes or the rules, such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
 - **Soften or drop a finding** if the notes show the GM made that choice on purpose. Published material doesn't show what the GM meant to do, so don't soften or drop a finding because of it.
 
-The notes, and the rules, don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.
+If you have earlier reviews, read the most recent one in full now, and use them this way:
+
+- **Follow up on "Next time."** If an earlier review suggested something and the GM did it this session, say so in "Since last review." If they didn't, mention it only if a similar moment came up again.
+- **Respect what the GM pushed back on.** If the GM disagreed with an earlier finding or corrected it, in a note, a memory, or a response added to that review, don't coach the same thing again as if they hadn't. Revisit it only if this session gives a new reason, and then say that you know they saw it differently.
+- **Spot patterns across sessions.** The same gap in several reviews, still showing this session, is worth more than one session's slip. Say it's a pattern.
+- **Don't repeat yourself.** If this session's finding matches an earlier review's, say what's different this time, or come at it from a new angle. Don't repeat the same advice word for word.
+
+The notes, the earlier reviews and the rules don't add top items or reorder them. Something the GM planned that never came up at the table isn't a finding. The GM was busy running the game, and remembering prep is a job for prep, not for a review.
 
 ## Step 7: Write the report
 
@@ -109,7 +119,7 @@ The notes, and the rules, don't add top items or reorder them. Something the GM 
 
 ### Layout
 
-Use this layout. Aim for about 1,000 to 1,400 words, a report the GM can read in about five minutes. Treat 1,400 as the upper end. The count includes headings and the line saying which principles you used.
+Use this layout. Aim for about 1,000 to 1,500 words, a report the GM can read in about five minutes. Treat 1,500 as the upper end. The count includes headings and the line saying which principles you used.
 
 ```markdown
 # Session <number> review (<date>)
@@ -117,6 +127,10 @@ Use this layout. Aim for about 1,000 to 1,400 words, a report the GM can read in
 ## Short version
 
 <Three to five sentences: the overall picture, and the top items in a phrase each.>
+
+## Since last review
+
+<Only if you had an earlier review. Two or three lines: which of its "Next time" suggestions came up this session, and how they went.>
 
 ## Top items for next session
 
@@ -162,3 +176,7 @@ Here's a top item at the right length:
 ### Delivering it
 
 If you can save files, save the full review as a Markdown file, and give the GM a short summary in the chat with the file's location. If you can't save files, give the full review in the chat.
+
+The review is the start of a conversation, not the end of one. End your chat message by inviting the GM to talk through any part of it: a top item, a strength, or something they saw differently. If they do, use what they tell you.
+
+**Save the GM's pushback for next time.** If the GM disagrees with a finding, or corrects something the review didn't know, offer to add a short note at the end of the saved review, under a heading "Your response", such as: "You disagreed with item 2. You see the long negotiation over the duel as part of the fiction, not a stall." Use the GM's own reasons, in a sentence or two. The next review reads this one, so it won't coach the same thing again. Add the note only if the GM agrees.

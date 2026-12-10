@@ -2,6 +2,17 @@
 
 Notes for people working on the skill. The agent running the skill doesn't read this file.
 
+## Earlier sessions
+
+These follow the player skill, so the two work the same way.
+
+- **Earlier transcripts are searched, never read in full.** Only this session's transcript is read in full. This keeps the cost flat as a campaign grows.
+- **Earlier reviews come after the fresh look.** The review picks its top items from this session first, then reads the most recent earlier review in full. It follows up on last time's "Next time" lines in a short "Since last review" section, names patterns across sessions, and avoids repeating the same advice. Earlier reviews can deepen an item but can't add one.
+- **Pushback carries over.** GMs often disagree with a finding when they talk a review through. If a note, a memory or the earlier review records that, the next review doesn't coach the same thing again unless the session gives a new reason. When the GM pushes back in the conversation after a review, the agent offers to add a "Your response" note to the saved review. Memories only exist in some apps, but the review file goes wherever the reviews go.
+- **The review starts a conversation.** The chat message invites the GM to talk any part of it through.
+
+A chained trial on Mythic Bastionland sessions 1 to 5 (December 2026) tested this. Each run got the earlier transcripts and the reviews from the runs before it. Every run found the earlier reviews without being told, and the "Since last review" sections followed up on the right suggestions. Before session 5, the GM added a "Your response" note to the session 4 review: an NPC's odd behavior was deliberate, because a shapeshifter had replaced her. The session 5 review then praised her behavior as a clue, and dropped the finding that earlier trials without that note had flagged as poor NPC running.
+
 ## Adding principles for a game
 
 1. Create `skills/gm-session-review/references/<game>.md`, for example `the-sprawl.md`.
@@ -11,6 +22,8 @@ Notes for people working on the skill. The agent running the skill doesn't read 
 A game's file replaces `universal.md` for that game. It isn't combined with it.
 
 ## Open questions
+
+- **Games where the world is set before play.** The universal principles assume the GM shapes the story around the players, as in Powered by the Apocalypse games. In OSR games such as Mythic Bastionland, much of the world is fixed in advance: an NPC only knows what their myth says, and an object's meaning is set. The Mythic Bastionland trials coached changing such facts, such as having NPCs talk about something outside their myth. Options include a principles file for OSR-style games, and a check that coaches how a set fact was presented rather than the fact itself. The problem seemed to fade in later sessions, once the campaign had more to work with.
 
 - **Encourage exciting risks vs. Think dangerously, but telegraph.** Encourage Exciting Risks is the invitation before a decision; Think Dangerously is the follow-through after it. They meet at the telegraph, since a warning can also be an invitation. Keep both for now and merge if reviews show they always say the same thing.
 

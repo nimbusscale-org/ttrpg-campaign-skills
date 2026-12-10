@@ -151,7 +151,7 @@ The notes and earlier reviews don't add top items or reorder them. They can deep
 
 ### Layout
 
-Use this layout. Aim for about 1,000 to 1,400 words, a report the player can read in about five minutes. Treat 1,400 as the upper end. The count includes headings and the line saying which principles you used. A rough count is fine.
+Use this layout. Aim for about 1,000 to 1,500 words, a report the player can read in about five minutes. Treat 1,500 as the upper end. The count includes headings and the line saying which principles you used. A rough count is fine.
 
 ```markdown
 # Session <number> review: <character> (<date>)

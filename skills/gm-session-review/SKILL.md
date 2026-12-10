@@ -109,7 +109,7 @@ The notes, and the rules, don't add top items or reorder them. Something the GM 
 
 ### Layout
 
-Use this layout. Aim for about 1,000 to 1,400 words, a report the GM can read in about five minutes. Treat 1,400 as the upper end. The count includes headings and the line saying which principles you used.
+Use this layout. Aim for about 1,000 to 1,500 words, a report the GM can read in about five minutes. Treat 1,500 as the upper end. The count includes headings and the line saying which principles you used.
 
 ```markdown
 # Session <number> review (<date>)

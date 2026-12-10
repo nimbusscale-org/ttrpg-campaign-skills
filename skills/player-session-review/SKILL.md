@@ -212,3 +212,5 @@ Here's a top item at the right length:
 ### Delivering it
 
 If you can save files, save the full review as a Markdown file, and give the player a short summary in the chat with the file's location. If you can't save files, give the full review in the chat.
+
+The review is the start of a conversation, not the end of one. End your chat message by inviting the player to talk through any part of it: a top item, where the character could go next, or an idea from earlier sessions they want to come back to. If they do, use what they tell you. For example, if they say they're still finding the character's voice, set aside ideas from their character creation session for now. If they say a thread matters to them, help them find ways to bring it into play.

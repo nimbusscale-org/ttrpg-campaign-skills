@@ -19,6 +19,7 @@ The review covers one player. The GM and the other players appear only where the
 - **Growth, not a portrait.** The character section is "Where <character> is growing": what tested the character, what changed or held, and openings to grow into. A full picture of the character's traits only helps in the first session or two. By session 20 the player already knows who their character is.
 - **Earlier transcripts are searched, never read in full.** Only this session's transcript is read in full. Earlier ones are searched for specific things, such as whether the character did something before or where a thread started. This keeps the cost flat as a campaign grows, and stops the review from calling something new when it isn't.
 - **Earlier reviews come after the fresh look.** The review picks its top items from this session first, then reads the most recent earlier review in full. Earlier reviews let it follow up on last time's "Next time" lines, name patterns across sessions, and avoid repeating the same advice. Like notes, they can deepen an item but can't add one.
+- **The review starts a conversation.** The player is expected to talk the review through with the agent afterward. So the skill doesn't try to judge when to bring up character creation ideas, or when to stop. The agent uses its judgment in the review, and the player steers in the conversation that follows.
 
 ## Adding principles for a game
 

@@ -99,7 +99,7 @@ If the GM gave you notes, use them now to improve the findings from steps 3 to 5
 If you have earlier reviews, read the most recent one in full now, and use them this way:
 
 - **Follow up on "Next time."** If an earlier review suggested something and the GM did it this session, say so in "Since last review." If they didn't, mention it only if a similar moment came up again.
-- **Respect what the GM pushed back on.** If the GM disagreed with an earlier finding, in a note, a memory, or a response added to that review, don't coach the same thing again as if they hadn't. Revisit it only if this session gives a new reason, and then say that you know they saw it differently.
+- **Respect what the GM pushed back on.** If the GM disagreed with an earlier finding or corrected it, in a note, a memory, or a response added to that review, don't coach the same thing again as if they hadn't. Revisit it only if this session gives a new reason, and then say that you know they saw it differently.
 - **Spot patterns across sessions.** The same gap in several reviews, still showing this session, is worth more than one session's slip. Say it's a pattern.
 - **Don't repeat yourself.** If this session's finding matches an earlier review's, say what's different this time, or come at it from a new angle. Don't repeat the same advice word for word.
 
@@ -179,4 +179,4 @@ If you can save files, save the full review as a Markdown file, and give the GM 
 
 The review is the start of a conversation, not the end of one. End your chat message by inviting the GM to talk through any part of it: a top item, a strength, or something they saw differently. If they do, use what they tell you.
 
-**Save the GM's pushback for next time.** If the GM disagrees with a finding, offer to add a short note at the end of the saved review, under a heading "Your response", such as: "You disagreed with item 2. You see the long negotiation over the duel as part of the fiction, not a stall." Use the GM's own reasons, in a sentence or two. The next review reads this one, so it won't coach the same thing again. Add the note only if the GM agrees.
+**Save the GM's pushback for next time.** If the GM disagrees with a finding, or corrects something the review didn't know, offer to add a short note at the end of the saved review, under a heading "Your response", such as: "You disagreed with item 2. You see the long negotiation over the duel as part of the fiction, not a stall." Use the GM's own reasons, in a sentence or two. The next review reads this one, so it won't coach the same thing again. Add the note only if the GM agrees.

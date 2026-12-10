@@ -44,7 +44,7 @@ Read the whole principles file before the transcript, so you can recognize momen
 
 ## Step 3: Read the transcript and find the moments
 
-**Check the file's layout before you read.** Some transcript files start with a summary or recap of the session, written after it was played. List only the headings or section markers first, without the text under them, and if there's a summary, skip it and start at the transcript itself. Step 1 explains why. When you search the file later, ignore any matches inside that summary.
+**Check the file's layout before you read.** Some transcript files start with a summary or recap of the session, written after it was played. List only the headings or section markers first, without the text under them. Don't print the file's opening lines to check, since they may be the summary. If there's a summary, skip it and start at the transcript itself. Step 1 explains why. When you search the file later, search only from the line where the transcript starts, so the summary never shows up in your results.
 
 **Read the whole transcript, to the end.** Many tools read files in pieces. If yours does, keep reading piece by piece, and check that you reached the transcript's last lines before moving on. That includes the talk after the GM ends the game. It's mostly out of character, but players often say there how they felt about the session or their character, and step 5 gives those worries priority. After each piece, keep short notes in your own working: the player's moments, what their character showed, the threads tied to their character, and how they interacted with each other character. These notes are for you, not a separate deliverable. They keep something from the first hour on your list when it comes back in the third.
 

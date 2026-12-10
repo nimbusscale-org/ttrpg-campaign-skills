@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Run one clean trial of the gm-session-review skill with `claude -p`.
+# Run one clean trial of a review skill with `claude -p`.
+# Set SKILL to pick which skill to test (default: gm-session-review), for
+# example SKILL=player-session-review.
 #
 # The run happens in a fresh temp folder that holds only a copy of the skill
 # (as a project skill) and a copy of the transcript. `--setting-sources
@@ -8,25 +10,32 @@
 # servers, such as the runner's claude.ai connectors.
 #
 # Usage: tools/trial-review.sh <transcript> <out-dir> "<request to the agent>" [extra files or folders...]
-# Extra files or folders (for example a rules folder, GM notes, or earlier
-# sessions' transcripts) are copied into the run folder next to the transcript.
-# The request should read like a GM's own message, for example:
+# Extra files or folders (for example a rules folder, GM notes, a player's
+# character notes, or earlier sessions' transcripts and reviews) are copied
+# into the run folder next to the transcript.
+# The request should read like the GM's or player's own message, for example:
 #   tools/trial-review.sh ~/transcripts/session-4.md \
 #     /tmp/gm-review-trial/run-4 \
 #     "Can you help me review the most recent session?" \
 #     ~/transcripts/session-1.md ~/transcripts/session-2.md ~/transcripts/session-3.md
+#   SKILL=player-session-review tools/trial-review.sh ~/transcripts/session-4.md \
+#     /tmp/player-review-trial/run-4 \
+#     "I play Ilsa. Can you review the most recent session and tell me how I played?" \
+#     ~/transcripts/session-3.md ~/reviews/session-3-review.md
 # Any Markdown file the agent creates in the run folder is copied to <out-dir>,
 # whatever it names it.
 set -euo pipefail
 
 transcript=$1 out=$2 request=$3
 shift 3
-model=${MODEL:-opus} effort=${EFFORT:-high}
+skill=${SKILL:-gm-session-review} model=${MODEL:-opus} effort=${EFFORT:-high}
 repo=$(cd "$(dirname "$0")/.." && pwd)
 
-work=$(mktemp -d /tmp/gm-review-run.XXXXXX)
+[ -d "$repo/skills/$skill" ] || { echo "No such skill: $skill" >&2; exit 1; }
+
+work=$(mktemp -d "/tmp/$skill-run.XXXXXX")
 mkdir -p "$work/.claude/skills" "$out"
-cp -r "$repo/skills/gm-session-review" "$work/.claude/skills/"
+cp -r "$repo/skills/$skill" "$work/.claude/skills/"
 cp "$transcript" "$work/"
 for extra in "$@"; do cp -r "$extra" "$work/"; done
 

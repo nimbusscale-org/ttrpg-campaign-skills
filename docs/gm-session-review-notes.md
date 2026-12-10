@@ -8,7 +8,8 @@ These follow the player skill, so the two work the same way.
 
 - **Earlier transcripts are searched, never read in full.** Only this session's transcript is read in full. This keeps the cost flat as a campaign grows.
 - **Earlier reviews come after the fresh look.** The review picks its top items from this session first, then reads the most recent earlier review in full. It follows up on last time's "Next time" lines in a short "Since last review" section, names patterns across sessions, and avoids repeating the same advice. Earlier reviews can deepen an item but can't add one.
-- **Pushback carries over.** GMs often disagree with a finding when they talk a review through. If a note, a memory or the earlier review records that, the next review doesn't coach the same thing again unless the session gives a new reason.
+- **Pushback carries over.** GMs often disagree with a finding when they talk a review through. If a note, a memory or the earlier review records that, the next review doesn't coach the same thing again unless the session gives a new reason. When the GM pushes back in the conversation after a review, the agent offers to add a "Your response" note to the saved review. Memories only exist in some apps, but the review file goes wherever the reviews go.
+- **The review starts a conversation.** The chat message invites the GM to talk any part of it through.
 
 ## Adding principles for a game
 

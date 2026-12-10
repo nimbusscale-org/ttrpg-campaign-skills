@@ -176,3 +176,7 @@ Here's a top item at the right length:
 ### Delivering it
 
 If you can save files, save the full review as a Markdown file, and give the GM a short summary in the chat with the file's location. If you can't save files, give the full review in the chat.
+
+The review is the start of a conversation, not the end of one. End your chat message by inviting the GM to talk through any part of it: a top item, a strength, or something they saw differently. If they do, use what they tell you.
+
+**Save the GM's pushback for next time.** If the GM disagrees with a finding, offer to add a short note at the end of the saved review, under a heading "Your response", such as: "You disagreed with item 2. You see the long negotiation over the duel as part of the fiction, not a stall." Use the GM's own reasons, in a sentence or two. The next review reads this one, so it won't coach the same thing again. Add the note only if the GM agrees.

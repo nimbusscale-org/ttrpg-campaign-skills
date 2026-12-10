@@ -11,7 +11,7 @@ Agent skills for people who run and play tabletop role-playing games. Each skill
 
 ## Install
 
-First get a copy of the skill folders: clone this repository, or download it as a ZIP from GitHub and unzip it. Each skill lives in `skills/<skill-name>/`. Copy the whole folder, not just `SKILL.md`, because the skill reads files in its `references/` folder. The steps below use `gm-session-review`. For the player skill, use `player-session-review` in its place.
+First get a copy of the skill folders: clone this repository, or download it as a ZIP from GitHub and unzip it. Each skill lives in `skills/<skill-name>/`. Copy the whole folder, not just `SKILL.md`, because the skill reads files in its `references/` folder. The steps below install both skills where that's a simple copy, and use `gm-session-review` otherwise. For the player skill, use `player-session-review` in its place.
 
 Menu names in the apps change often. If a step below doesn't match what you see, look for "Skills" in the app's sidebar or settings.
 
@@ -22,6 +22,7 @@ Copy the skill folder into your personal skills folder, so it's available in eve
 ```sh
 mkdir -p ~/.claude/skills
 cp -r skills/gm-session-review ~/.claude/skills/
+cp -r skills/player-session-review ~/.claude/skills/
 ```
 
 To use it in one project only, copy it into that project's `.claude/skills/` folder instead. Claude uses the skill when you ask for a session review. You can also start it directly with `/gm-session-review` or `/player-session-review`.
@@ -33,6 +34,7 @@ Copy the skill folder into your personal skills folder:
 ```sh
 mkdir -p ~/.agents/skills
 cp -r skills/gm-session-review ~/.agents/skills/
+cp -r skills/player-session-review ~/.agents/skills/
 ```
 
 To use it in one repository only, copy it into that repository's `.agents/skills/` folder instead. If the skill doesn't show up, restart Codex.

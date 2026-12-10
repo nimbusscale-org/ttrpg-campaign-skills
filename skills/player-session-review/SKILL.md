@@ -5,13 +5,13 @@ description: Review a player's own play in a tabletop role-playing game session,
 
 # Player session review
 
-Review a recorded tabletop RPG session and coach one player on their own play. Act as a **coach, not a critic**: show the player how their character came across, find moments where a different approach could have made the game better, and suggest what they could try the next time a similar moment comes up. Write to the player as "you".
+Review a recorded tabletop RPG session and coach one player on their own play. Act as a **coach, not a critic**: show the player how their character came across and where they're growing, find moments where a different approach could have made the game better, and suggest what they could try the next time a similar moment comes up. Write to the player as "you".
 
 The review is for the player's own use. **Write every review as if that player will read it.** If someone else asks for a review of a player, such as their GM, still write it to the player as "you", in a way the player would be glad to read. Never rank the player against the others at the table.
 
 The review is about one player. The GM and the other players appear only where they touch that player's play: the openings they offered, and how the characters got along. Don't review how the GM ran the game or how the other players played.
 
-The work has two layers. The analysis is the foundation: find the moments and tie them to principles. The coaching is what the player actually reads: how their character came across, what could have been different, and what to try next time. Do the full analysis, but put only the coaching in the report.
+The work has two layers. The analysis is the foundation: find the moments and tie them to principles. The coaching is what the player actually reads: how their character is growing, what could have been different, and what to try next time. Do the full analysis, but put only the coaching in the report.
 
 Follow the steps in order.
 
@@ -23,7 +23,9 @@ Ask the player only one thing, and only if you need to: which speaker they are. 
 - **Which speaker is the player.** The review is useless if it's about the wrong person, so this is the one thing worth asking about. Look for clues first. The request may give their username or their character's name. If it gives a character name, find the speaker who answers when the GM addresses that character. If you still can't tell which speaker is the player, ask before reviewing. Don't guess.
 - **Which character they play, and who plays the other characters.** Players speak both in character and as themselves. Look for clues at the table, such as the GM saying "Vayne, what do you do?" and one speaker answering. Watch for characters who go by more than one name. If you can't tell which character a speaker plays, refer to that speaker by their label in the transcript.
 - **Which game it is.** This picks the principles in step 2. Work it out from the request, the transcript or the notes. If you can't tell, use the universal principles.
-- **The player's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be a character sheet, a backstory, what the player intends for the character, or summaries of earlier sessions. If the request itself describes the character or the player's intentions, treat that as notes too. So does the transcript of an earlier session where the player described their character, such as a character creation session. Use it the same way as notes, in step 6. Don't ask for notes. Many reviews will have none.
+- **The player's notes.** Use any notes you already have access to: files in the project or folder you're working in, project files, or memories. They might be a character sheet, a backstory, what the player intends for the character, or summaries of earlier sessions. If the request itself describes the character or the player's intentions, treat that as notes too. Don't ask for notes. Many reviews will have none.
+- **Earlier transcripts.** Transcripts of earlier sessions of the same game, if you have them. **Never read them in full.** Read only this session's transcript in full. Search the earlier ones for specific things when you need to: whether the character did or said something before, where a thread started, or what the player said about their character in a character creation session. What the player said there counts as notes, in step 6.
+- **Earlier reviews.** Reviews of this player's character from earlier sessions, if you have them. They're usually saved as Markdown files titled "Session <n> review: <character>". Use only reviews of this player's character, never reviews of other players. Don't open them until step 6. Then read the most recent one in full. Search older ones when you need to.
 - **The game's rules.** If you have them, look things up when you need to, so you can follow what's happening at the table. You don't need to read them all. Don't ask for the rules.
 
 **Don't read anything written about this session after it was played:** recaps, extracted events, earlier reviews of it, or notes updated from it. They carry someone else's view of what mattered, and you'll anchor on it instead of on what happened. Material about earlier sessions and the wider campaign is fine. If a file mixes the two, use a version from before this session if one exists, or skip the parts about this session.
@@ -60,7 +62,15 @@ A transcript makes big moments loud and missed openings silent. So scan for thre
 2. **Quiet misses.** Moments handed to the player: the GM asked them something, an NPC spoke to their character, another character reached out to theirs, a setback hit them, or a hook touched their backstory. For each, ask what else that moment could have carried. A question to the character answered with a shrug, or a setback that passed without a reaction, is often where the best coaching is.
 3. **Threads the character carries.** Things tied to the player's character: a goal they stated, a promise they made, a relationship, something they picked up, a part of their past that came up. Follow each one through the session. Each time its subject comes back, that's a chance for the player to pick it up. Note when it came back and they didn't.
 
-**How the character came across.** As you read, keep notes on what the character showed through what they did and said: traits, values, fears, priorities, loyalties. Note what stayed consistent, any tensions or contradictions, and anything new the character revealed or any way they changed. Focus on what came out in play, not on what you know of their backstory. Sort each observation into one of three kinds:
+**Where the character is growing.** As you read, note three things:
+
+- **Tested.** Moments that pushed the character: a hard choice, a loss, a clash with someone they care about, a part of their past coming back.
+- **Changed or held.** What shifted because of it, such as a character who starts a scene guarded and ends it open. Or what held firm under pressure. Holding firm is a choice worth naming too.
+- **Openings.** Threads from this session the character could grow into: a question left open, a relationship that moved, a value that got tested and isn't settled.
+
+In a character's first session or two, also note the traits, values, fears and loyalties the character showed, since there's nothing earlier to compare against yet. In later sessions the player already knows who their character is, so keep to what this session tested or changed. Describe growth within this session, such as from one scene to the next. Call something new for the character only if earlier transcripts or reviews show it's new. Otherwise you might praise as growth something the player has played for ten sessions.
+
+Focus on what came out in play, not on what you know of their backstory. Sort each observation into one of three kinds:
 
 - **Shown.** Clear from what the character did or said.
 - **Interpretation.** A reasonable reading of what was shown. Say it's a reading.
@@ -85,7 +95,7 @@ Before a moment becomes a finding, run these checks. Drop or rewrite anything th
 - **Can the player change it?** Coaching only helps if the player could do something differently. Being talked over on a busy voice call, or the GM ruling something out, isn't the player's to control. Leave it out.
 - **Would the player already know this?** "Pay attention" or "be more engaged" helps no one. Look for what the player isn't thinking about.
 - **Did the table give room?** Before suggesting the player invent something about the world, check that the session shows the table allows it, as Leave Your Mark explains. Without that evidence, keep suggestions to the player's own character, answering when asked, and building on what others add.
-- **Check before calling something missing.** Before saying the player never mentioned something, such as a goal, a person from their past or a reaction, search the transcript for it. A reaction counts even if it came earlier. Before saying the character didn't react to a reveal, look for what they said when the subject first came up.
+- **Check before calling something missing.** Before saying the player never mentioned something, such as a goal, a person from their past or a reaction, search the transcript for it. A reaction counts even if it came earlier. Before saying the character didn't react to a reveal, look for what they said when the subject first came up. If you have earlier transcripts, search them too, since the reaction may have come in an earlier session.
 - **Check that there was room to act.** A moment that came just before the GM ended the session, or just before a scene cut away, isn't a miss in the same way. The player may have meant to pick it up next time. Don't make it a top item. At most, mention it as something to carry into the next session.
 - **Whose thread was it?** A hook aimed at another character isn't this player's miss. A question the GM put to the whole table is shared, so don't pin it on one player.
 - **Friction isn't automatically a gap.** A dispute between characters with opposed views is often good drama. Ask what it did for the game: did the other players seem to enjoy it, and did it feed the story? Flag it only if it stalled play or another player clearly objected at the table. The same goes for one character harming or changing another: flag it only when the other player clearly objected, since tables often settle that off the recording.
@@ -105,7 +115,9 @@ Also pick:
 - **Up to three smaller notes.** Findings worth a line that didn't make the top items.
 - **One thing the player might not have noticed.** A grounded observation about their character or their play that they likely haven't seen themselves: a pattern across the session, a trait that came out in play, a habit, or a tension in the character. It must rest on specific moments. Don't use it for flattery.
 
-## Step 6: Use the player's notes, if there are any
+## Step 6: Use the player's notes and earlier reviews, if there are any
+
+Do this only after you've chosen what to lead with from this session's transcript. That way this session gets a fresh look, instead of a repeat of what earlier reviews found.
 
 If you have notes on the character, use them now:
 
@@ -115,7 +127,14 @@ If you have notes on the character, use them now:
 - **Check facts the transcript can't show,** such as what a character's ability does or who someone from their past is.
 - **Soften or drop a finding** if the notes show the player made that choice on purpose.
 
-The notes don't add top items or reorder them. They can deepen an item the transcript already supports, such as explaining why a place the session went matters to the character. Something the player planned that never came up at the table isn't a finding on its own, unless it shows up in the comparison above.
+If you have earlier reviews, read the most recent one in full now, and use them this way:
+
+- **Follow up on "Next time."** If an earlier review suggested something and the player did it this session, say so, as a strength or in the growth section. If they didn't, leave it out unless a similar moment came up again. Then mention it once, gently.
+- **Spot patterns across sessions.** The same gap in several reviews, still showing this session, is worth more than one session's slip. Say it's a pattern.
+- **Don't repeat yourself.** If this session's finding matches an earlier review's, say what's different this time, or come at it from a new angle. Don't repeat the same advice word for word.
+- **Track growth across sessions.** Use earlier reviews to say how the character has changed since then, in the growth section.
+
+The notes and earlier reviews don't add top items or reorder them. They can deepen an item the transcript already supports, such as explaining why a place the session went matters to the character. Something the player planned that never came up at the table isn't a finding on its own, unless it shows up in the comparison above.
 
 ## Step 7: Write the report
 
@@ -141,9 +160,9 @@ Use this layout. Aim for about 1,000 to 1,400 words, a report the player can rea
 
 <Three to five sentences: the overall picture, and the top items in a phrase each.>
 
-## How <character> came across
+## Where <character> is growing
 
-<One or two paragraphs: the traits the character showed through what they did, any tensions, and anything that changed. Say when something is a reading rather than something shown. If you had notes, compare the character in play with what the player intended.>
+<One or two paragraphs: what tested the character this session, what changed or held, and one or two openings the character could grow into. In a character's first session or two, start with a short picture of the traits the character showed. Say when something is a reading rather than something shown. If you had notes, compare the character in play with what the player intended. If you had earlier reviews, say how the character has moved since then, and whether last time's "Next time" lines came up.>
 
 **Something you might not have noticed.** <One grounded observation, tied to specific moments.>
 

@@ -16,6 +16,9 @@ The review covers one player. The GM and the other players appear only where the
 - **How much a player may invent depends on the table.** The universal principles only coach inventing world facts when the session shows the table allows it. A game's own principles file can widen this, for example for a PbtA game where players are expected to invent freely.
 - **No speaking-time numbers.** Spotlight is judged by which moments mattered, the same way the GM skill does it. The review does point out when the player took over other players' moments. It never coaches a quiet player to talk more for its own sake.
 - **The player's intentions come last.** The review reads the player's notes on their character after the transcript. That way it finds how the character came across before comparing that with what the player meant.
+- **Growth, not a portrait.** The character section is "Where <character> is growing": what tested the character, what changed or held, and openings to grow into. A full picture of the character's traits only helps in the first session or two. By session 20 the player already knows who their character is.
+- **Earlier transcripts are searched, never read in full.** Only this session's transcript is read in full. Earlier ones are searched for specific things, such as whether the character did something before or where a thread started. This keeps the cost flat as a campaign grows, and stops the review from calling something new when it isn't.
+- **Earlier reviews come after the fresh look.** The review picks its top items from this session first, then reads the most recent earlier review in full. Earlier reviews let it follow up on last time's "Next time" lines, name patterns across sessions, and avoid repeating the same advice. Like notes, they can deepen an item but can't add one.
 
 ## Adding principles for a game
 

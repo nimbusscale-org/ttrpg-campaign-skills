@@ -119,6 +119,10 @@ Also pick:
 
 Do this only after you've chosen what to lead with from this session's transcript. That way this session gets a fresh look, instead of a repeat of what earlier reviews found.
 
+**Look for earlier context before you write.** Check the folder or project you're working in, and your memories, for the player's notes and earlier sessions' transcripts. Don't wait for the player to point you to them. For each top item, strength and smaller note, where the character is growing, and the one thing the player might not have noticed, search them for the people, places and storylines involved, especially a returning NPC or someone mentioning an earlier session. Earlier context can explain why a scene worked, or why it mattered to the character. Step 1's limits still apply: search earlier transcripts, don't read them in full, and skip anything written about this session after it was played. If you come across the GM's private notes, don't use them. They could spoil the game for the player.
+
+If what you find changes why a moment worked or mattered, what the character could have known, or what you'd suggest, work it into that part of the review and say where it came from, such as "in session 2" or "your backstory". If you find nothing earlier, review the session on its own, and don't guess about earlier events.
+
 If you have notes on the character, use them now:
 
 - **Compare what the player intended with how the character came across.** This is often the most useful part of the review. Say where they match, briefly. Say where they differ, with the moments that show it: a trait in the notes that never showed in play, or a trait that showed in play that isn't in the notes. A difference isn't automatically a fault. Sometimes a character finds a better shape in play than the one planned. Say which way it seems to go, and leave the choice to the player.

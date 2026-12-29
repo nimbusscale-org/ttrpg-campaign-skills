@@ -90,7 +90,11 @@ Also pick:
 
 Do this only after you've chosen what to lead with from this session's transcript. That way this session gets a fresh look, instead of a repeat of what earlier reviews found.
 
-If the GM gave you notes, use them now to improve the findings from steps 3 to 5:
+**Look for earlier context before you write.** Check the folder or project you're working in, and your memories, for the GM's notes and earlier sessions' transcripts. Don't wait for the GM to point you to them. For each top item, strength, smaller note and character's spotlight, search them for the people, places and storylines involved, especially a returning NPC or a player mentioning an earlier session. Earlier context can explain why a scene worked, or why it mattered to a character. Step 1's limits still apply: search earlier transcripts, don't read them in full, and skip anything written about this session after it was played.
+
+If what you find changes why a moment worked or mattered, what the players could have known, or what you'd suggest, work it into that part of the review and say where it came from, such as "in session 2" or "your prep notes". Keep what only the GM knew separate from what the players knew. If you find nothing earlier, review the session on its own, and don't guess about earlier events.
+
+If you have notes, use them now to improve the findings from steps 3 to 5:
 
 - **Rewrite "what could have been tried" for the GM's actual world.** If the notes say the ledger names the duke's spy, the clerk can hint at that, instead of "if the ledger matters later." If the notes say an NPC is secretly an enemy, that NPC could have been the one to offer the players a tempting shortcut. The *Next time* line stays the same: the notes change the example, not the lesson.
 - **Check facts the transcript can't show,** using the notes or the rules, such as whether a character's ability had anything to restore, or what a monster's weaknesses were.
